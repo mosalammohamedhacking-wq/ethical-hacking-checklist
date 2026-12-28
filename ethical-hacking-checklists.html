@@ -1,0 +1,1855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecChecklist — Complete Ethical Hacking Checklists</title>
+  <meta name="description" content="Comprehensive interactive checklists covering every major domain of authorized ethical hacking and penetration testing: OSINT, Network, Web, API, Active Directory, Linux, Cloud, Kubernetes, Mobile, Wireless, IoT, Social Engineering, and Reporting." />
+  <meta name="theme-color" content="#1e2023" />
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}:root{color-scheme:dark;--background:#1e2023;--sidebar:#232629;--card:#292c31;--card-border:#393d44;--border:#3a3e45;--foreground:#e8eaed;--muted-foreground:#a2a8b1;--placeholder:#777e88;--primary:#7fb2e5;--primary-foreground:#14171b;--link:#8fc1f0;--success:#6cc79a;--warning:#e0a95a;--error:#ee7d80;--code-foreground:#d8dce2}*,:after,:before{border-color:var(--border);box-sizing:border-box}body{background-color:var(--background);color:var(--foreground);min-height:100vh;font-size:14px;line-height:1.5}::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background-color:color-mix(in srgb,var(--muted-foreground) 28%,transparent);border-radius:999px;border:2px solid transparent;background-clip:content-box}::-webkit-scrollbar-thumb:hover{background-color:color-mix(in srgb,var(--muted-foreground) 48%,transparent)}.surface-card{background-color:var(--card);border:1px solid var(--card-border)}.surface-subtle{background-color:color-mix(in srgb,var(--card) 60%,var(--background));border:1px solid var(--border)}.surface-hover:hover{background-color:color-mix(in srgb,var(--foreground) 4%,transparent)}.nav-active{background-color:color-mix(in srgb,var(--primary) 12%,transparent);color:var(--foreground);font-weight:600}.nav-active .nav-icon{color:var(--primary)}.badge-critical{color:var(--error);background-color:color-mix(in srgb,var(--error) 13%,transparent);border:1px solid color-mix(in srgb,var(--error) 28%,transparent)}.badge-high{color:var(--warning);background-color:color-mix(in srgb,var(--warning) 14%,transparent);border:1px solid color-mix(in srgb,var(--warning) 30%,transparent)}.badge-medium{color:var(--link);background-color:color-mix(in srgb,var(--link) 13%,transparent);border:1px solid color-mix(in srgb,var(--link) 28%,transparent)}.badge-low{color:var(--muted-foreground);background-color:color-mix(in srgb,var(--muted-foreground) 11%,transparent);border:1px solid color-mix(in srgb,var(--muted-foreground) 24%,transparent)}.badge-success{color:var(--success);background-color:color-mix(in srgb,var(--success) 13%,transparent);border:1px solid color-mix(in srgb,var(--success) 28%,transparent)}.badge-std{color:var(--muted-foreground);background-color:color-mix(in srgb,var(--foreground) 4%,transparent);border:1px solid var(--border)}.chk-btn{width:20px;height:20px;min-width:20px;border-radius:6px;border:1.5px solid color-mix(in srgb,var(--muted-foreground) 50%,transparent);background-color:var(--background);display:inline-flex;align-items:center;justify-content:center;transition:background-color .14s ease,border-color .14s ease,transform .12s ease;cursor:pointer}.chk-btn:hover{border-color:var(--primary)}.chk-btn:active{transform:scale(.92)}.chk-btn[data-state=done]{background-color:var(--success);border-color:var(--success);color:var(--background)}.chk-btn[data-state=na]{background-color:color-mix(in srgb,var(--muted-foreground) 20%,transparent);border-color:color-mix(in srgb,var(--muted-foreground) 40%,transparent);color:var(--muted-foreground)}.progress-track{background-color:color-mix(in srgb,var(--foreground) 9%,transparent);border-radius:999px;overflow:hidden}.progress-fill{background-color:var(--primary);transition:width .26s cubic-bezier(.22,1,.36,1);border-radius:999px}.progress-fill-done{background-color:var(--success)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--primary);outline-offset:2px}.modal-backdrop{background-color:color-mix(in srgb,var(--foreground) 35%,transparent);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}@keyframes fadeSlide{0%{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.animate-in{animation:fadeSlide .18s ease-out}.cmd-box{background-color:color-mix(in srgb,var(--foreground) 5%,var(--background));border:1px solid var(--border);color:var(--code-foreground)}.sticky-header{background-color:color-mix(in srgb,var(--background) 92%,transparent)}.domain-card:hover{border-color:color-mix(in srgb,var(--primary) 50%,transparent)}.flag-active{color:var(--error);background-color:color-mix(in srgb,var(--error) 12%,transparent)}.na-active{color:var(--foreground);background-color:color-mix(in srgb,var(--foreground) 12%,transparent)}@media print{#modal-root,#toast-root,.no-print,aside,header{display:none!important}main{padding:0!important;margin:0!important;max-width:100%!important}.surface-card{-moz-column-break-inside:avoid;break-inside:avoid;border:1px solid}.phase-body{display:block!important}}.modal-backdrop{background:rgb(0 0 0/.6)}.modal-backdrop,.sticky-header{-webkit-backdrop-filter:none;backdrop-filter:none}.sticky-header{background:var(--background)}[data-item-row]{content-visibility:auto;contain-intrinsic-size:auto 80px;cursor:pointer}[data-item-row]:hover{background:hsla(0,0%,100%,.03)}[data-item-row] .details{cursor:auto}.kb-cur{box-shadow:inset 3px 0 0 var(--primary);background:rgb(127 178 229/.08)}.domain-card:hover{transform:translateY(-2px)}button:active{transform:scale(.97)}.no-anim .animate-in{animation:none}.details.animate-in{animation:fadeSlide .12s ease-out}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media print{:root{color-scheme:light;--background:#fff;--card:#fff;--foreground:#000;--muted-foreground:#444;--border:#ccc;--card-border:#ccc;--code-foreground:#000}[data-item-row]{content-visibility:visible}}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.visible{visibility:visible}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.inset-y-0{top:0;bottom:0}.bottom-4{bottom:1rem}.left-0{left:0}.left-3{left:.75rem}.right-4{right:1rem}.top-0{top:0}.top-1\/2{top:50%}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.-ml-2{margin-left:-.5rem}.-mt-0\.5{margin-top:-.125rem}.mr-1{margin-right:.25rem}.mt-0\.5{margin-top:.125rem}.mt-10{margin-top:2.5rem}.mt-3{margin-top:.75rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.\!hidden{display:none!important}.hidden{display:none}.h-1{height:.25rem}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-2{height:.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-\[90vh\]{max-height:90vh}.min-h-screen{min-height:100vh}.w-1\.5{width:.375rem}.w-10{width:2.5rem}.w-2{width:.5rem}.w-24{width:6rem}.w-72{width:18rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-2xl{max-width:42rem}.max-w-5xl{max-width:64rem}.max-w-\[160px\]{max-width:160px}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-full{--tw-translate-x:-100%}.-translate-x-full,.-translate-y-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%}.-rotate-90{--tw-rotate:-90deg}.-rotate-90,.rotate-180{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-180{--tw-rotate:180deg}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.resize-y{resize:vertical}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-3\.5{gap:.875rem}.gap-4{gap:1rem}.space-y-0\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.125rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.125rem*var(--tw-space-y-reverse))}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-3\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.875rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.875rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-\[var\(--border\)\]>:not([hidden])~:not([hidden]){border-color:var(--border)}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.rounded{border-radius:.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-\[var\(--border\)\]{border-color:var(--border)}.border-transparent{border-color:transparent}.bg-\[var\(--background\)\]{background-color:var(--background)}.bg-\[var\(--card\)\]{background-color:var(--card)}.bg-\[var\(--primary\)\]{background-color:var(--primary)}.bg-\[var\(--sidebar\)\]{background-color:var(--sidebar)}.p-1{padding:.25rem}.p-1\.5{padding:.375rem}.p-10{padding:2.5rem}.p-2{padding:.5rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-1{padding-bottom:.25rem}.pb-2{padding-bottom:.5rem}.pb-2\.5{padding-bottom:.625rem}.pb-3{padding-bottom:.75rem}.pl-9{padding-left:2.25rem}.pr-3{padding-right:.75rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-2\.5{padding-top:.625rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.capitalize{text-transform:capitalize}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-\[var\(--border\)\]{color:var(--border)}.text-\[var\(--error\)\]{color:var(--error)}.text-\[var\(--foreground\)\]{color:var(--foreground)}.text-\[var\(--link\)\]{color:var(--link)}.text-\[var\(--muted-foreground\)\]{color:var(--muted-foreground)}.text-\[var\(--primary\)\]{color:var(--primary)}.text-\[var\(--primary-foreground\)\]{color:var(--primary-foreground)}.text-\[var\(--success\)\]{color:var(--success)}.line-through{text-decoration-line:line-through}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-65{opacity:.65}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-2xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline{outline-style:solid}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.backdrop-blur-sm,.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-200{transition-duration:.2s}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.placeholder\:text-\[var\(--placeholder\)\]::-moz-placeholder{color:var(--placeholder)}.placeholder\:text-\[var\(--placeholder\)\]::placeholder{color:var(--placeholder)}.hover\:text-\[var\(--error\)\]:hover{color:var(--error)}.hover\:text-\[var\(--foreground\)\]:hover{color:var(--foreground)}.hover\:text-\[var\(--primary\)\]:hover{color:var(--primary)}.hover\:underline:hover{text-decoration-line:underline}.hover\:opacity-90:hover{opacity:.9}.focus\:border-\[var\(--primary\)\]:focus{border-color:var(--primary)}.group:hover .group-hover\:text-\[var\(--primary\)\]{color:var(--primary)}@media (min-width:640px){.sm\:flex{display:flex}.sm\:hidden{display:none}.sm\:w-28{width:7rem}.sm\:max-w-none{max-width:none}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-start{align-items:flex-start}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:border-l{border-left-width:1px}.sm\:border-\[var\(--border\)\]{border-color:var(--border)}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:pl-4{padding-left:1rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:inline{display:inline}.md\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}}@media (min-width:1024px){.lg\:sticky{position:sticky}.lg\:top-0{top:0}.lg\:hidden{display:none}.lg\:h-screen{height:100vh}.lg\:translate-x-0{--tw-translate-x:0px;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}</style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased">
+
+  <!-- Shell Layout -->
+  <div class="flex min-h-screen w-full min-w-0">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 z-40 hidden modal-backdrop lg:hidden" aria-hidden="true"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" aria-label="Checklist domains"
+      class="fixed inset-y-0 left-0 z-50 w-72 shrink-0 -translate-x-full transform border-r border-[var(--border)] bg-[var(--sidebar)] transition-transform duration-200 ease-out lg:sticky lg:top-0 lg:h-screen lg:translate-x-0 flex flex-col">
+
+      <!-- Brand -->
+      <div class="flex items-center justify-between gap-2 px-4 py-4 border-b border-[var(--border)]">
+        <button id="brand-home-btn" class="flex items-center gap-2.5 text-left min-w-0 group" title="Go to overview">
+          <div class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0" style="background-color: color-mix(in srgb, var(--primary) 14%, transparent); color: var(--primary);">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="font-semibold text-sm leading-tight truncate tracking-tight">SecChecklist</div>
+            <div class="text-xs text-[var(--muted-foreground)] truncate">Ethical Hacking Playbook</div>
+          </div>
+        </button>
+        <button id="sidebar-close-btn" class="lg:hidden p-1.5 rounded-md text-[var(--muted-foreground)] surface-hover" aria-label="Close navigation">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Engagement Summary Card inside Sidebar -->
+      <div class="px-3.5 py-3 border-b border-[var(--border)] space-y-2">
+        <div class="flex items-center justify-between gap-2 text-xs">
+          <span class="text-[var(--muted-foreground)] font-medium">Overall Progress</span>
+          <span id="sidebar-overall-pct" class="font-mono font-semibold tabular-nums">0%</span>
+        </div>
+        <div class="progress-track h-1.5 w-full">
+          <div id="sidebar-overall-bar" class="progress-fill h-full" style="width: 0%"></div>
+        </div>
+        <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)] tabular-nums">
+          <span id="sidebar-overall-counts">0 / 0 checks</span>
+          <span id="sidebar-findings-badge" class="hidden font-medium text-[var(--error)]">0 findings</span>
+        </div>
+      </div>
+
+      <!-- Primary Views -->
+      <div class="px-2 pt-2.5 pb-1 space-y-0.5">
+        <button data-nav-view="overview" class="nav-item w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg text-xs text-left transition-colors surface-hover">
+          <span class="flex items-center gap-2.5 min-w-0">
+            <span class="nav-icon shrink-0 text-[var(--muted-foreground)]">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+            </span>
+            <span class="truncate font-medium">Overview</span>
+          </span>
+          <span class="text-xs text-[var(--muted-foreground)] tabular-nums font-mono" id="nav-count-domains">14</span>
+        </button>
+        <button data-nav-view="all" class="nav-item w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg text-xs text-left transition-colors surface-hover">
+          <span class="flex items-center gap-2.5 min-w-0">
+            <span class="nav-icon shrink-0 text-[var(--muted-foreground)]">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </span>
+            <span class="truncate font-medium">All Checklists</span>
+          </span>
+          <span class="text-xs text-[var(--muted-foreground)] tabular-nums font-mono" id="nav-count-all">0</span>
+        </button>
+        <button data-nav-view="findings" class="nav-item w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg text-xs text-left transition-colors surface-hover">
+          <span class="flex items-center gap-2.5 min-w-0">
+            <span class="nav-icon shrink-0 text-[var(--muted-foreground)]">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+            </span>
+            <span class="truncate font-medium">Flagged Findings</span>
+          </span>
+          <span id="nav-count-findings" class="px-1.5 py-0.5 rounded-md text-xs tabular-nums font-mono badge-low">0</span>
+        </button>
+      </div>
+
+      <div class="px-4 pt-3 pb-1 text-xs font-medium text-[var(--muted-foreground)] uppercase tracking-wider">Domains</div>
+
+      <!-- Domain List -->
+      <nav id="sidebar-domain-list" class="flex-1 overflow-y-auto px-2 pb-3 space-y-0.5" aria-label="Security testing domains"></nav>
+
+      <!-- Sidebar Footer Actions -->
+      <div class="p-3 border-t border-[var(--border)] flex items-center gap-1.5">
+        <button id="btn-export-open" class="flex-1 flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover transition-colors">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          Export
+        </button>
+        <button id="btn-import-trigger" class="flex-1 flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover transition-colors">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>
+          Import
+        </button>
+        <input id="import-file-input" type="file" accept=".json,application/json" class="hidden" />
+        <button id="btn-reset-open" class="p-1.5 rounded-lg text-[var(--muted-foreground)] surface-subtle hover:text-[var(--error)] transition-colors" title="Reset checklist progress" aria-label="Reset checklist progress">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Sticky Top Toolbar -->
+      <header class="sticky top-0 z-30 border-b border-[var(--border)] sticky-header backdrop-blur-sm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-2.5 flex items-center gap-2.5">
+          <button id="sidebar-open-btn" class="lg:hidden p-2 -ml-2 rounded-lg text-[var(--foreground)] surface-hover" aria-label="Open menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" x2="21" y1="6" y2="6"/><line x1="3" x2="21" y1="12" y2="12"/><line x1="3" x2="21" y1="18" y2="18"/></svg>
+          </button>
+
+          <!-- Search -->
+          <div class="relative flex-1 min-w-0">
+            <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-[var(--muted-foreground)] pointer-events-none" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="search-input" type="search" placeholder="Search checks, tools, OWASP, CVSS, ports... (/)"
+              class="w-full pl-9 pr-3 py-1.5 rounded-lg text-xs sm:text-sm bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:border-[var(--primary)]" />
+          </div>
+
+          <!-- Mobile Filter Toggle -->
+          <button id="mobile-filter-toggle" class="sm:hidden p-2 rounded-lg surface-subtle text-[var(--muted-foreground)] shrink-0" aria-label="Toggle filters" aria-expanded="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+          </button>
+
+          <!-- Desktop Inline Filters + Add Button -->
+          <div class="hidden sm:flex items-center gap-2 shrink-0">
+            <select id="filter-status" aria-label="Filter by status"
+              class="px-2.5 py-1.5 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]">
+              <option value="all">Status: All</option>
+              <option value="remaining">Remaining</option>
+              <option value="done">Completed</option>
+              <option value="flagged">Findings Only</option>
+              <option value="na">Marked N/A</option>
+            </select>
+            <select id="filter-priority" aria-label="Filter by priority"
+              class="px-2.5 py-1.5 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]">
+              <option value="all">Priority: All</option>
+              <option value="critical">Critical</option>
+              <option value="high">High</option>
+              <option value="medium">Medium</option>
+              <option value="low">Low</option>
+            </select>
+          </div>
+
+          <button id="btn-add-custom" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            <span class="hidden md:inline">Add Check</span>
+          </button>
+        </div>
+
+        <!-- Collapsible Mobile Filters Row -->
+        <div id="mobile-filters-row" class="hidden sm:hidden px-4 pb-2.5 flex items-center gap-2">
+          <select id="filter-status-m" aria-label="Filter by status"
+            class="flex-1 px-2.5 py-1.5 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]">
+            <option value="all">Status: All</option>
+            <option value="remaining">Remaining</option>
+            <option value="done">Completed</option>
+            <option value="flagged">Findings Only</option>
+            <option value="na">Marked N/A</option>
+          </select>
+          <select id="filter-priority-m" aria-label="Filter by priority"
+            class="flex-1 px-2.5 py-1.5 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]">
+            <option value="all">Priority: All</option>
+            <option value="critical">Critical</option>
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Low</option>
+          </select>
+        </div>
+
+        <!-- Mobile Horizontal Quick Tabs -->
+        <div class="lg:hidden flex items-center gap-1 px-4 pb-2 overflow-x-auto whitespace-nowrap">
+          <button data-nav-view="overview" class="mobile-tab px-2.5 py-1 rounded-md text-xs font-medium surface-subtle">Overview</button>
+          <button data-nav-view="all" class="mobile-tab px-2.5 py-1 rounded-md text-xs font-medium surface-subtle">All Checks</button>
+          <button data-nav-view="findings" class="mobile-tab px-2.5 py-1 rounded-md text-xs font-medium surface-subtle">Findings</button>
+        </div>
+      </header>
+
+      <!-- Main Workspace -->
+      <main id="main-content" class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-6 space-y-6 min-w-0"></main>
+
+      <!-- Footer -->
+      <footer class="no-print border-t border-[var(--border)] mt-10">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+          <p>
+            <strong class="text-[var(--foreground)] font-medium">Authorized Testing Only:</strong>
+            Use these checklists solely on systems with explicit written permission, in-scope bug bounty programs, or isolated labs.
+          </p>
+          <span class="shrink-0 tabular-nums">Progress auto-saved locally</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Modal Root -->
+  <div id="modal-root" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 modal-backdrop" role="dialog" aria-modal="true">
+    <div id="modal-panel" class="w-full max-w-lg rounded-xl surface-card shadow-2xl overflow-hidden animate-in max-h-[90vh] flex flex-col"></div>
+  </div>
+
+  <!-- Toast Root -->
+  <div id="toast-root" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none max-w-sm"></div>
+
+  <script>
+    /* =====================================================================
+       ETHICAL HACKING CHECKLIST DATA
+       Item tuple schema:
+       [id, phase, title, priority ('critical'|'high'|'medium'|'low'),
+        standard, objective, tools, cmd]
+       ===================================================================== */
+    const DOMAINS = [
+      {
+        id: 'pre-engagement',
+        name: 'Pre-Engagement & Legal',
+        short: 'Pre-Engagement',
+        icon: 'file-shield',
+        desc: 'Written authorization, rules of engagement, scope boundaries, emergency contacts, and safe testing logistics before any packet is sent.',
+        standard: 'PTES / NIST 800-115',
+        items: [
+          ['pre-1', 'Authorization & Scope', 'Confirm signed Rules of Engagement (RoE) and Letter of Authorization', 'critical', 'PTES', 'Verify legal permission naming exact entities, IP ranges, domains, cloud accounts, and testing windows before initiating active scans.', 'Legal review, RoE doc', '# Verify written scope sheet signatures & dates before starting'],
+          ['pre-2', 'Authorization & Scope', 'Document explicit in-scope and out-of-scope assets', 'critical', 'PTES', 'Record allowed CIDRs, FQDNs, APIs, mobile app package IDs, and explicitly excluded third-party SaaS or safety-critical hosts.', 'Scope tracker', '# Maintain allowlist.txt & denylist.txt for all automated tools'],
+          ['pre-3', 'Authorization & Scope', 'Define allowed vs. prohibited testing techniques', 'high', 'NIST 800-115', 'Clarify whether DoS/stress testing, social engineering, physical entry, persistence, or destructive payloads are permitted or barred.', 'RoE matrix', '# Never run DoS, wiper, or unapproved exploit modules'],
+          ['pre-4', 'Authorization & Scope', 'Confirm testing window, time zone, and blackout dates', 'medium', 'PTES', 'Align active scanning hours with peak business traffic avoidance and customer maintenance windows.', 'Shared calendar', '# Record window in UTC + client local timezone'],
+          ['pre-5', 'Operations & Safety', 'Establish emergency & escalation contacts (24/7)', 'critical', 'PTES', 'Record primary/backup client contacts, SOC phone/email, and exact trigger conditions for immediate stop-testing alerts.', 'Contact sheet', '# Test encrypted communication channel prior to kickoff'],
+          ['pre-6', 'Operations & Safety', 'Set up source IP allowlisting and testing VPN', 'high', 'PTES', 'Ensure testing traffic originates from known, dedicated egress IPs documented with the client blue team or SOC.', 'VPN / Jump box', 'curl -s https://ifconfig.me  # Confirm documented egress IP'],
+          ['pre-7', 'Operations & Safety', 'Prepare encrypted evidence storage & data retention policy', 'high', 'ISO 27001', 'Use full-disk encryption and agree on retention/destruction timelines for screenshots, captures, and PII.', 'LUKS / VeraCrypt / BitLocker', '# Agree on encrypted delivery portal (avoid unencrypted email)'],
+          ['pre-8', 'Operations & Safety', 'Provision test accounts across all required privilege roles', 'medium', 'WSTG-INFO', 'Request at least two accounts per role (e.g., admin, manager, standard user, unauthenticated) for authorization matrix testing.', 'Password manager', '# Store issued credentials in encrypted vault; track account IDs'],
+          ['pre-9', 'Operations & Safety', 'Verify blue-team deconfliction & incident response posture', 'medium', 'PTES', 'Determine if the assessment is announced (white/gray box) or unannounced (red team) and who handles true-positive alerts.', 'Kickoff notes', '# Log timestamps (UTC) for every high-impact test action'],
+          ['pre-10', 'Operations & Safety', 'Back up tooling, wordlists, and note templates offline', 'low', 'Ops', 'Ensure isolated testing VM snapshots, logging enabled for all terminal sessions, and clean report templates ready.', 'tmux / script / VM snapshot', 'script -a ~/engagement-session.log  # Log terminal audit trail']
+        ]
+      },
+      {
+        id: 'osint-recon',
+        name: 'OSINT & Reconnaissance',
+        short: 'OSINT & Recon',
+        icon: 'radar',
+        desc: 'Passive intelligence gathering and controlled active discovery to map the external attack surface, tech stack, and exposed metadata.',
+        standard: 'PTES / OWASP WSTG-INFO',
+        items: [
+          ['osint-1', 'Passive Intelligence', 'Query WHOIS, registrar, ASN, and BGP IP ranges', 'medium', 'WSTG-INFO-01', 'Identify organization-owned IP blocks, autonomous system numbers, registrars, and related subsidiaries within scope.', 'whois, bgp.he.net, amass', 'whois example.com && dig +short NS example.com'],
+          ['osint-2', 'Passive Intelligence', 'Inspect Certificate Transparency (CT) logs for subdomains', 'high', 'WSTG-INFO-04', 'Discover staging, dev, internal-named, and forgotten hostnames issued TLS certificates.', 'crt.sh, subfinder', 'subfinder -d example.com -silent | sort -u'],
+          ['osint-3', 'Passive Intelligence', 'Enumerate DNS records (A, AAAA, MX, TXT, CNAME, SRV, NS)', 'high', 'WSTG-INFO-04', 'Find mail gateways, SaaS verifications, SPF/DMARC configs, cloud CNAMEs (for dangling subdomain checks), and SRV endpoints.', 'dig, dnsx', 'dig example.com ANY +noall +answer; dig _dmarc.example.com TXT'],
+          ['osint-4', 'Passive Intelligence', 'Check for dangling DNS / subdomain takeover candidates', 'high', 'WSTG-CONF-10', 'Identify CNAME records pointing to unclaimed cloud buckets, PaaS apps, CDNs, or third-party SaaS.', 'dnsx, nuclei (templates)', 'subfinder -d example.com -silent | dnsx -cname -resp'],
+          ['osint-5', 'Passive Intelligence', 'Review public search engine dorks & archive history', 'medium', 'WSTG-INFO-01', 'Search indexed directories, exposed PDFs, login portals, old endpoints, and Wayback URLs for forgotten assets.', 'Google/Bing dorks, gau, waybackurls', 'echo example.com | waybackurls | sort -u | head -n 50'],
+          ['osint-6', 'Passive Intelligence', 'Check public code repositories for leaked secrets/configs', 'critical', 'MITRE T1593', 'Audit official org repos, gists, and commit history for API keys, tokens, internal URLs, or hardcoded credentials.', 'gitleaks, trufflehog', 'gitleaks detect --source ./org-repo --no-banner'],
+          ['osint-7', 'Passive Intelligence', 'Extract metadata from publicly accessible documents', 'low', 'MITRE T1593', 'Inspect PDF, DOCX, and XLSX files for usernames, internal software versions, paths, and printer/host names.', 'exiftool', 'exiftool sample-public-report.pdf'],
+          ['osint-8', 'Passive Intelligence', 'Map cloud storage names, SaaS tenants & M&A domains', 'medium', 'WSTG-INFO-01', 'Identify public object storage buckets, third-party vendor portals, status pages, and acquired brand domains.', 'Amass, public OSINT', '# Verify ownership strictly before adding to active scope'],
+          ['osint-9', 'Active Discovery', 'Probe live HTTP/HTTPS hosts and capture page titles/status', 'high', 'WSTG-INFO-04', 'Filter discovered hostnames for active web services, redirects, status codes, and virtual host mappings.', 'httpx', 'cat subs.txt | httpx -status-code -title -tech-detect -silent'],
+          ['osint-10', 'Active Discovery', 'Fingerprint web servers, frameworks, CDNs, and WAFs', 'medium', 'WSTG-INFO-02', 'Identify frameworks, reverse proxies, CMS versions, and WAF presence to tailor manual testing accurately.', 'wafw00f, httpx, whatweb', 'wafw00f https://example.com'],
+          ['osint-11', 'Active Discovery', 'Analyze robots.txt, sitemap.xml, security.txt, and well-known paths', 'low', 'WSTG-INFO-03', 'Review disallowed paths, security contact files, OpenID configs, and assetlinks manifests.', 'curl', 'curl -sI https://example.com/robots.txt https://example.com/.well-known/security.txt'],
+          ['osint-12', 'Active Discovery', 'Check breach-exposure posture for corporate domain (passive)', 'medium', 'MITRE T1589', 'Assess whether employee email formats and historical third-party breaches expose credential-stuffing risk.', 'HaveIBeenPwned (Enterprise)', '# Never download or use leaked credentials against live systems']
+        ]
+      },
+      {
+        id: 'network',
+        name: 'Network Penetration Testing',
+        short: 'Network',
+        icon: 'network',
+        desc: 'Internal and external infrastructure assessment covering host discovery, port/service enumeration, segmentation, and protocol hardening.',
+        standard: 'PTES / NIST 800-115',
+        items: [
+          ['net-1', 'Discovery & Scanning', 'Perform live host discovery across all in-scope subnets', 'high', 'PTES', 'Identify active IPv4 and IPv6 hosts using ICMP, ARP (internal), and targeted TCP/UDP probes without overwhelming brittle OT devices.', 'nmap', 'nmap -sn -iL scope.txt -oA host_discovery'],
+          ['net-2', 'Discovery & Scanning', 'Run full TCP port scan (1–65535) on in-scope hosts', 'critical', 'PTES', 'Never stop at top-1000 ports; management panels, databases, and debug agents frequently sit on non-standard ports.', 'nmap, rustscan, masscan', 'nmap -p- --min-rate 1000 -T4 -iL live.txt -oA tcp_full'],
+          ['net-3', 'Discovery & Scanning', 'Scan top UDP services (DNS, SNMP, NTP, TFTP, IKE, Syslog)', 'high', 'PTES', 'UDP services frequently expose unauthenticated info leaks or amplification/misconfiguration risks.', 'nmap', 'nmap -sU --top-ports 100 -sV -iL live.txt -oA udp_top100'],
+          ['net-4', 'Discovery & Scanning', 'Perform service version detection and banner grabbing', 'high', 'PTES', 'Confirm exact software versions and patch levels on every open port rather than relying solely on port numbers.', 'nmap', 'nmap -sV -sC -p <open_ports> <target> -oA svc_enum'],
+          ['net-5', 'Service Enumeration', 'Audit SMB (139/445) signing, null sessions, shares & SMBv1', 'critical', 'CIS / PTES', 'Check if SMB signing is disabled (enabling relay attacks), anonymous shares expose secrets, or deprecated SMBv1 is active.', 'nmap, crackmapexec/netexec, smbclient', 'nmap -p445 --script smb2-security-mode,smb-protocols <target>'],
+          ['net-6', 'Service Enumeration', 'Check SNMP (161/udp) community strings and SNMPv3 auth', 'high', 'CIS', 'Verify default strings (public/private) are disabled and SNMPv3 uses authPriv rather than unencrypted modes.', 'snmpwalk, onesixtyone', 'nmap -sU -p161 --script snmp-info <target>'],
+          ['net-7', 'Service Enumeration', 'Test DNS (53) zone transfers, recursion & split-horizon leaks', 'medium', 'WSTG-INFO', 'Verify AXFR is restricted to authorized secondaries and external resolvers disallow open recursion.', 'dig', 'dig axfr @ns1.example.com example.com'],
+          ['net-8', 'Service Enumeration', 'Inspect SSH (22), RDP (3389), VNC (5900) & WinRM (5985/5986)', 'high', 'CIS', 'Check weak ciphers, password auth exposure, NLA enforcement on RDP, unencrypted WinRM HTTP, and internet exposure.', 'ssh-audit, nmap', 'nmap -p22,3389,5900,5985,5986 --script ssh2-enum-algos,rdp-ntlm-info <target>'],
+          ['net-9', 'Service Enumeration', 'Audit SMTP (25/465/587) open relay, VRFY/EXPN & TLS', 'medium', 'CIS', 'Ensure relays reject unauthorized external routing, disable user enumeration commands, and enforce STARTTLS.', 'nmap, swaks', 'nmap -p25,587 --script smtp-commands,smtp-open-relay <target>'],
+          ['net-10', 'Service Enumeration', 'Inspect NFS (2049), rsync (873), FTP (21) & database ports', 'critical', 'PTES', 'Check anonymous FTP, world-readable NFS exports, unauthenticated Redis/MongoDB/Elasticsearch/Postgres exposure.', 'showmount, nmap', 'showmount -e <target> && nmap -p21,873,6379,27017,9200 -sV <target>'],
+          ['net-11', 'Service Enumeration', 'Audit TLS/SSL configurations, expiry & deprecated protocols', 'high', 'WSTG-CRYP-01', 'Confirm TLS 1.0/1.1, SSLv3, weak CBC/RC4 ciphers, self-signed certs, and expired certificates are remediated.', 'testssl.sh, sslscan', 'testssl.sh --warnings batch https://<target>:443'],
+          ['net-12', 'Internal & Segmentation', 'Check VLAN isolation, guest-to-corp & OT/IT segmentation', 'critical', 'NIST / PCI-DSS', 'Verify untrusted networks (guest Wi-Fi, DMZ, CDE boundaries) cannot route to internal management or domain networks.', 'nmap, traceroute', 'traceroute -n <internal_target>'],
+          ['net-13', 'Internal & Segmentation', 'Assess link-local name resolution (LLMNR, NBT-NS, mDNS) posture', 'high', 'MITRE T1557', 'Check if internal endpoints broadcast fallback queries susceptible to poisoning/relay attacks when DNS fails.', 'Wireshark / passive capture', '# Observe passively in Wireshark: udp.port == 5355 || udp.port == 137'],
+          ['net-14', 'Internal & Segmentation', 'Review firewall egress filtering rules (outbound ports)', 'medium', 'CIS', 'Verify compromised workstations cannot freely initiate outbound traffic over arbitrary high ports, DNS, or SMB (445).', 'egress check', '# Confirm only required egress destinations/protocols are permitted'],
+          ['net-15', 'Internal & Segmentation', 'Audit network gear management interfaces (SNMP, Telnet, HTTP)', 'critical', 'CIS', 'Ensure switches, routers, firewalls, and IPMI/iLO/iDRAC interfaces are isolated on dedicated management VLANs with strong auth.', 'nmap, browser', '# Verify zero Telnet/HTTP admin panels exposed on user VLANs'],
+          ['net-16', 'Validation & Hygiene', 'Manually validate automated scanner findings (remove false positives)', 'high', 'PTES', 'Confirm exploitability and exact impact of every CVE flagged by scanners; record versions, banners, and safe PoC evidence.', 'Nuclei, OpenVAS, Nessus', 'nuclei -l live.txt -severity critical,high -rl 30']
+        ]
+      },
+      {
+        id: 'web',
+        name: 'Web Application Testing',
+        short: 'Web Apps',
+        icon: 'globe',
+        desc: 'Full-stack web security checklist aligned with OWASP WSTG v4.2 and OWASP Top 10 covering auth, access control, injection, logic, and client-side checks.',
+        standard: 'OWASP WSTG v4.2 / ASVS',
+        items: [
+          ['web-1', 'Recon & Config', 'Spider endpoints, JS bundles, source maps & hidden routes', 'high', 'WSTG-INFO-05', 'Inspect loaded JavaScript for API routes, debug flags, client-side secrets, admin routes, and leaked `.map` files.', 'Burp Suite, katana, ffuf', 'katana -u https://target.tld -jc -d 3 -silent'],
+          ['web-2', 'Recon & Config', 'Check security headers (CSP, HSTS, X-Frame-Options, Referrer, Permissions)', 'medium', 'WSTG-CONF-07', 'Verify restrictive Content-Security-Policy, HSTS with preload/includeSubDomains, nosniff, and anti-clickjacking headers.', 'curl, Burp', 'curl -sIL https://target.tld | grep -iE "strict|content-security|x-frame|x-content|referrer|permissions"'],
+          ['web-3', 'Recon & Config', 'Check exposed backup files, .git/.env, debug consoles & directory listing', 'critical', 'WSTG-CONF-04', 'Test for exposed `.git/HEAD`, `.env`, `phpinfo`, Swagger UI, Actuator endpoints, and verbose error stack traces.', 'ffuf, dirsearch', 'ffuf -u https://target.tld/FUZZ -w common.txt -mc 200,301,302,403'],
+          ['web-4', 'Recon & Config', 'Verify HTTP methods (PUT/DELETE/TRACE) & HSTS/HTTPS redirection', 'medium', 'WSTG-CONF-06', 'Confirm HTTP redirects strictly to HTTPS and unsafe/unused HTTP verbs are rejected by the server.', 'curl', 'curl -i -X OPTIONS https://target.tld/'],
+          ['web-5', 'Auth & Session', 'Test authentication controls: lockout, rate limits & username enumeration', 'high', 'WSTG-ATHN-03', 'Compare response messages, status codes, and timing on valid vs. invalid users across login, signup, and password reset.', 'Burp Intruder / Turbo', '# Compare exact body length & response time for valid vs. invalid user'],
+          ['web-6', 'Auth & Session', 'Evaluate password policy, MFA enforcement & MFA bypass paths', 'critical', 'WSTG-ATHN-01', 'Check breached password blocking, MFA replay/rate limits, backup codes, direct step-skipping, and "remember me" tokens.', 'Burp Suite', '# Attempt direct navigation to post-login endpoint after step 1 only'],
+          ['web-7', 'Auth & Session', 'Audit password reset & email verification workflows', 'critical', 'WSTG-ATHN-09', 'Check token entropy, expiration, single-use invalidation, Host header injection, and cross-account token substitution.', 'Burp Repeater', '# Verify old reset link fails after reuse or password change'],
+          ['web-8', 'Auth & Session', 'Check session cookie flags (Secure, HttpOnly, SameSite) & rotation', 'high', 'WSTG-SESS-02', 'Confirm session IDs are regenerated upon login/privilege change, invalidated server-side on logout, and have adequate idle timeouts.', 'DevTools, Burp', '# Log out, then replay previous session cookie against authenticated endpoint'],
+          ['web-9', 'Authorization', 'Test horizontal privilege escalation (IDOR) across all object IDs', 'critical', 'WSTG-ATHZ-04', 'Swap numeric IDs, UUIDs, filenames, or email references between User A and User B on read, update, and delete actions.', 'Burp Autorize', '# Always verify both GET reads and PUT/PATCH/DELETE mutations'],
+          ['web-10', 'Authorization', 'Test vertical privilege escalation & forced browsing to admin routes', 'critical', 'WSTG-ATHZ-02', 'Attempt to access admin endpoints, role-change parameters, and staff exports using low-privilege and unauthenticated sessions.', 'Burp Autorize', '# Test every privileged endpoint with standard user & anonymous tokens'],
+          ['web-11', 'Authorization', 'Verify multi-tenant isolation & server-side authorization checks', 'critical', 'WSTG-ATHZ-02', 'Ensure tenant identifiers in headers, cookies, subdomains, or JSON bodies cannot cross tenant data boundaries.', 'Burp Repeater', '# Swap X-Tenant-ID / org_id between isolated test tenants'],
+          ['web-12', 'Injection & Input', 'Test for SQL / NoSQL / LDAP injection across all inputs', 'critical', 'WSTG-INPV-05', 'Inspect query params, JSON bodies, headers, sort/filter columns, and search fields using parameterized verification probes.', 'Burp, sqlmap (safe)', '# Confirm parameterized queries / ORM binding on every dynamic filter'],
+          ['web-13', 'Injection & Input', 'Test reflected, stored, and DOM-based Cross-Site Scripting (XSS)', 'high', 'WSTG-INPV-01', 'Verify context-aware output encoding across HTML body, attributes, JS strings, URLs, Markdown renderers, and DOM sinks.', 'Burp, DevTools', '# Test benign probe strings and inspect exact encoding in DOM/source'],
+          ['web-14', 'Injection & Input', 'Check Server-Side Request Forgery (SSRF) on webhooks/fetchers/PDFs', 'critical', 'WSTG-INPV-19', 'Inspect URL importers, avatars, link previews, XML parsers, and export generators for internal IP / cloud metadata reachability.', 'Burp Collaborator / interactsh', '# Verify outbound allowlists and IMDSv2 enforcement on cloud hosts'],
+          ['web-15', 'Injection & Input', 'Test OS command injection, SSTI, and XML External Entity (XXE)', 'critical', 'WSTG-INPV-12', 'Audit file converters, template previews, email templates, XML/SVG/DOCX uploads, and diagnostic forms for unsafe evaluation.', 'Burp Repeater', '# Verify XML parsers disable DTDs and external entity resolution'],
+          ['web-16', 'Injection & Input', 'Test path traversal / LFI on file download, view & locale params', 'critical', 'WSTG-ATHZ-01', 'Inspect parameters referencing filenames, templates, reports, or languages for directory traversal escaping the intended root.', 'Burp Repeater', '# Confirm canonical path resolution & strict basename allowlists'],
+          ['web-17', 'Logic & Files', 'Review file upload validation (type, size, storage, execution)', 'high', 'WSTG-BUSL-08', 'Verify magic-byte checking, random server filenames, non-executable storage (object storage), SVG XSS handling, and size limits.', 'Burp Suite', '# Ensure uploaded HTML/SVG cannot execute scripts on main app origin'],
+          ['web-18', 'Logic & Files', 'Test business logic: price/qty tampering, workflow bypass & race conditions', 'high', 'WSTG-BUSL-01', 'Test negative quantities, skipped checkout/approval steps, coupon stacking, and concurrent requests for double-spend/TOCTOU.', 'Burp Turbo Intruder', '# Send parallel single-packet requests on coupon/balance endpoints'],
+          ['web-19', 'Client-Side & Crypto', 'Check CSRF protection & CORS Access-Control-Allow-Origin rules', 'high', 'WSTG-SESS-05', 'Verify state-changing requests enforce CSRF tokens/SameSite and CORS never reflects arbitrary origins with Credentials: true.', 'curl, Burp', 'curl -si -H "Origin: https://evil.example" https://target.tld/api/me | grep -i access-control'],
+          ['web-20', 'Client-Side & Crypto', 'Check sensitive data in URLs, localStorage, caches & HTTP responses', 'medium', 'WSTG-CRYP-03', 'Confirm tokens/PII do not leak in query strings, Referer headers, browser caches (`Cache-Control: no-store`), or error payloads.', 'DevTools, Burp', '# Inspect Application > LocalStorage/SessionStorage and Cache-Control headers']
+        ]
+      },
+      {
+        id: 'api',
+        name: 'API Security Testing',
+        short: 'API Security',
+        icon: 'brackets',
+        desc: 'Dedicated checklist for REST, GraphQL, gRPC, and WebSocket APIs mapped to OWASP API Security Top 10 (2023).',
+        standard: 'OWASP API Top 10 (2023)',
+        items: [
+          ['api-1', 'Discovery & Inventory', 'Collect OpenAPI/Swagger, WSDL, GraphQL schemas & Postman specs', 'high', 'API9:2023', 'Locate machine-readable documentation across `/swagger.json`, `/openapi.yaml`, `/api-docs`, and client source bundles.', 'kiterunner, ffuf', 'ffuf -u https://api.target.tld/FUZZ -w api-docs-wordlist.txt'],
+          ['api-2', 'Discovery & Inventory', 'Check deprecated, beta, and shadow API versions (v1 vs v2 vs v3)', 'high', 'API9:2023', 'Verify older API versions do not remain active with weaker authentication, missing rate limits, or bypassed validation.', 'Burp, diff tools', '# Replay v3 restricted requests against /v1/ and /v2/ paths'],
+          ['api-3', 'Auth & Authorization', 'Test Broken Object Level Authorization (BOLA) on every endpoint', 'critical', 'API1:2023', 'Verify every path/query/body object identifier validates ownership and tenant scope server-side across all HTTP verbs.', 'Burp Autorize', '# Test nested routes e.g. /orgs/{A}/invoices/{B}'],
+          ['api-4', 'Auth & Authorization', 'Test Broken Function Level Authorization (BFLA)', 'critical', 'API5:2023', 'Confirm administrative verbs (DELETE, PUT, PATCH) and staff routes reject regular user tokens regardless of HTTP method override.', 'Burp Repeater', '# Check X-HTTP-Method-Override and /admin/* vs /users/* symmetry'],
+          ['api-5', 'Auth & Authorization', 'Test Broken Object Property Level Authorization / Mass Assignment', 'high', 'API3:2023', 'Check responses for excessive data exposure (emails, hashes, internal flags) and test injecting `role`, `isAdmin`, `price`, `verified`.', 'Burp Repeater', '# Add unexpected privileged fields to PATCH/POST JSON payloads'],
+          ['api-6', 'Tokens & OAuth2', 'Audit JWT signing, alg confusion, expiry, claims & key storage', 'critical', 'API2:2023', 'Check for `alg: none`, weak HMAC secrets, RS256→HS256 confusion, `kid`/`jku` header injection, missing `exp`/`aud`/`iss` checks.', 'jwt_tool, Burp JWT Editor', 'python3 jwt_tool.py <token>  # Inspect header, claims & algorithm'],
+          ['api-7', 'Tokens & OAuth2', 'Review OAuth2 / OIDC flows (redirect_uri, state, PKCE, scopes)', 'critical', 'API2:2023', 'Verify exact `redirect_uri` matching, mandatory `state` CSRF defense, PKCE for public clients, and minimal scope enforcement.', 'Burp Suite', '# Verify authorization codes expire quickly and are single-use'],
+          ['api-8', 'Abuse & Resiliency', 'Test rate limiting, pagination caps & resource exhaustion', 'high', 'API4:2023', 'Check missing quotas on auth, OTP, search, export, and GraphQL queries; test oversized `limit=100000` and batch arrays.', 'Burp, ffuf', '# Test whether X-Forwarded-For / header rotation bypasses rate limiter'],
+          ['api-9', 'Abuse & Resiliency', 'Review Server-Side Request Forgery & unsafe third-party API trust', 'high', 'API7 / API10', 'Check webhook URL validation, OAuth callback URLs, and whether external API responses are sanitized before DB/HTML/SQL use.', 'interactsh, Burp', '# Ensure redirect hops from allowed domains cannot reach internal IPs'],
+          ['api-10', 'GraphQL Specific', 'Check GraphQL introspection, field suggestions & batching/depth limits', 'medium', 'API4 / API8', 'Verify introspection is disabled in prod if sensitive, depth/complexity limits prevent DoS, and aliases/batching enforce rate limits.', 'InQL, graphw00f', 'curl -s -X POST -H "Content-Type: application/json" -d \'{"query":"{__schema{types{name}}}"}\' https://api.target.tld/graphql'],
+          ['api-11', 'GraphQL Specific', 'Test per-field/per-resolver authorization on GraphQL mutations & queries', 'critical', 'API1 / API5', 'Ensure sensitive nested fields enforce auth checks identically to top-level resolvers and cannot be leaked via alternate paths.', 'InQL, Burp', '# Check node(id: ...) Relay global ID resolution for BOLA'],
+          ['api-12', 'gRPC & WebSockets', 'Audit WebSocket auth, Origin validation & message-level authz', 'high', 'API2 / API8', 'Verify CSWSH defense via Origin checking, auth on handshake AND each message, and schema validation against injection.', 'Burp WS History', '# Replay WebSocket frames with another user\'s object ID'],
+          ['api-13', 'gRPC & WebSockets', 'Check gRPC reflection, TLS enforcement & protobuf auth interceptors', 'medium', 'API8 / API9', 'Verify server reflection is disabled in production, mTLS/TLS is enforced, and every RPC method validates caller claims.', 'grpcurl', 'grpcurl -plaintext <host>:<port> list  # Should fail in prod'],
+          ['api-14', 'Config & Headers', 'Verify strict Content-Type checks, CORS, and error handling', 'medium', 'API8:2023', 'Ensure APIs reject unexpected XML/form content types if JSON-only, enforce CORS allowlists, and hide stack traces.', 'curl, Burp', 'curl -si https://api.target.tld/nonexistent | head -n 20']
+        ]
+      },
+      {
+        id: 'active-directory',
+        name: 'Active Directory & Windows',
+        short: 'Active Directory',
+        icon: 'server',
+        desc: 'Enterprise Windows domain assessment covering Kerberos, NTLM relay resilience, GPO/ACL attack paths, ADCS, and lateral movement hardening.',
+        standard: 'MITRE ATT&CK / CIS AD',
+        items: [
+          ['ad-1', 'Enumeration', 'Map domain controllers, trusts, OUs, GPOs & password policy', 'high', 'MITRE T1482', 'Review domain functional level, fine-grained password policies (FGPP), bidirectional/external trusts, and stale accounts.', 'netexec, PowerView, ADExplorer', 'nxc smb <dc_ip> -u <user> -p <pass> --pass-pol'],
+          ['ad-2', 'Enumeration', 'Analyze privilege & ACL attack paths with BloodHound', 'critical', 'MITRE T1069', 'Collect AD graph data to visualize shortest paths to Domain Admins via nested groups, GenericAll, WriteDacl, or ForceChangePassword.', 'bloodhound-python, SharpHound', 'bloodhound-python -u <user> -p <pass> -d corp.local -ns <dc_ip> -c All'],
+          ['ad-3', 'Kerberos & Creds', 'Audit SPN accounts for Kerberoasting exposure (weak passwords / RC4)', 'critical', 'MITRE T1558.003', 'Check privileged user accounts with SPNs configured and confirm AES-256 enforcement and long managed service passwords (gMSA).', 'impacket-GetUserSPNs, Rubeus', 'impacket-GetUserSPNs corp.local/<user>:<pass> -dc-ip <dc_ip>'],
+          ['ad-4', 'Kerberos & Creds', 'Check accounts with "Do not require Kerberos preauthentication" (AS-REP)', 'high', 'MITRE T1558.004', 'Verify no accounts have DONT_REQ_PREAUTH enabled unnecessarily, protecting against offline AS-REP hash cracking.', 'impacket-GetNPUsers', 'impacket-GetNPUsers corp.local/ -dc-ip <dc_ip> -usersfile users.txt'],
+          ['ad-5', 'Kerberos & Creds', 'Audit unconstrained, constrained & resource-based delegation (RBCD)', 'critical', 'MITRE T1558', 'Verify only Domain Controllers hold unconstrained delegation and check computer accounts allowed to delegate to sensitive services.', 'BloodHound, findDelegation', 'impacket-findDelegation corp.local/<user>:<pass> -dc-ip <dc_ip>'],
+          ['ad-6', 'Relay & Coercion', 'Check LDAP signing, LDAP channel binding & SMB signing', 'critical', 'MITRE T1557', 'Verify LDAP signing, EPA/channel binding, and SMB signing are enforced across servers AND workstations to stop NTLM relays.', 'nxc, ldapdomaindump', 'nxc ldap <dc_ip> -u <user> -p <pass> -M ldap-checker'],
+          ['ad-7', 'Relay & Coercion', 'Check WebClient service, Print Spooler & coercion surface', 'high', 'MITRE T1187', 'Identify unnecessary Print Spooler/WebDAV services on servers and DCs that enable authentication coercion.', 'nxc', 'nxc smb <hosts> -u <user> -p <pass> -M spooler -M webdav'],
+          ['ad-8', 'ADCS & PKI', 'Audit Active Directory Certificate Services (ESC1–ESC13)', 'critical', 'MITRE T1649', 'Review certificate templates for overly permissive enrollment, ENROLLEE_SUPPLIES_SUBJECT, weak EKUs, and CA web enrollment HTTP.', 'Certipy', 'certipy find -u <user>@corp.local -p <pass> -dc-ip <dc_ip>'],
+          ['ad-9', 'GPO & Shares', 'Scan SYSVOL, NETLOGON & file shares for legacy passwords / GPP', 'high', 'MITRE T1552.006', 'Verify no deprecated `cpassword` XMLs, hardcoded script creds, unattended installs, or backup config files reside in shared folders.', 'nxc, Snaffler', 'nxc smb <dc_ip> -u <user> -p <pass> -M gpp_password'],
+          ['ad-10', 'Lateral & Tiering', 'Check Tier 0/1/2 admin separation & local admin password reuse (LAPS)', 'critical', 'CIS AD', 'Verify Windows LAPS is deployed for unique local admin passwords and Domain Admins never log into lower-tier workstations.', 'BloodHound, LAPS audit', 'nxc smb <subnet> -u <user> -p <pass> --laps'],
+          ['ad-11', 'Lateral & Tiering', 'Audit machine account quota (ms-DS-MachineAccountQuota)', 'medium', 'MITRE T1136', 'Best practice sets ms-DS-MachineAccountQuota to 0 so standard users cannot join rogue computer objects for RBCD.', 'ldapsearch, nxc', 'nxc ldap <dc_ip> -u <user> -p <pass> -M maq'],
+          ['ad-12', 'Defense & Recovery', 'Inspect EDR coverage, PowerShell logging, Defender ASR & KRBTGT age', 'high', 'CIS AD', 'Confirm KRBTGT rotated twice periodically, Script Block Logging/Sysmon enabled, and Tier 0 backup/recovery tested offline.', 'AD audit script', '# Check KRBTGT passwordLastSet attribute & Protected Users group']
+        ]
+      },
+      {
+        id: 'linux-host',
+        name: 'Linux & Host PrivEsc',
+        short: 'Linux & Host',
+        icon: 'terminal',
+        desc: 'System-level security audit and privilege escalation verification for Linux servers, jump boxes, and UNIX workstations.',
+        standard: 'CIS Linux / GTFOBins',
+        items: [
+          ['lin-1', 'System Enumeration', 'Check OS release, kernel version & missing security patches', 'high', 'CIS Linux', 'Review kernel version for publicly known local privilege escalation advisories and verify automated patch management.', 'uname, linux-exploit-suggester', 'uname -a && cat /etc/os-release && apt list --upgradable 2>/dev/null'],
+          ['lin-2', 'System Enumeration', 'Inspect users, groups, UID 0 accounts & shell access', 'medium', 'CIS Linux', 'Verify only `root` has UID 0, service accounts use `/usr/sbin/nologin`, and no unused/legacy accounts remain active.', '/etc/passwd, /etc/group', 'awk -F: \'($3 == 0) {print}\' /etc/passwd; getent group sudo wheel docker'],
+          ['lin-3', 'Privileges & Sudo', 'Audit `sudo -l` rules for NOPASSWD, wildcards & dangerous binaries', 'critical', 'GTFOBins', 'Verify sudo grants follow least privilege without shell escapes, wildcard injection, or preserved dangerous env vars (LD_PRELOAD).', 'sudo', 'sudo -l  # Inspect env_keep, NOPASSWD, and command arguments'],
+          ['lin-4', 'Privileges & Sudo', 'Enumerate SUID/SGID binaries & compare against baseline', 'high', 'CIS Linux', 'Identify unexpected custom or writable SUID/SGID binaries capable of spawning elevated contexts or reading protected files.', 'find', 'find / -perm -4000 -type f 2>/dev/null | sort'],
+          ['lin-5', 'Privileges & Sudo', 'Inspect Linux file capabilities (`getcap`)', 'high', 'CIS Linux', 'Check for risky capabilities such as `cap_setuid`, `cap_dac_read_search`, or `cap_sys_admin` assigned to interpreters/utilities.', 'getcap', 'getcap -r / 2>/dev/null'],
+          ['lin-6', 'Persistence & Tasks', 'Audit cron jobs, systemd timers, init scripts & writable scripts', 'high', 'CIS Linux', 'Ensure scripts executed by root cron/timers and their parent directories are not group/world-writable; check PATH hijacking.', 'crontab, systemctl', 'ls -la /etc/cron* /var/spool/cron/crontabs 2>/dev/null; systemctl list-timers --all'],
+          ['lin-7', 'Permissions & Secrets', 'Search for world-writable files/dirs, writable `/etc/passwd` & NFS squash', 'high', 'CIS Linux', 'Confirm critical config files, service units, and library directories restrict write access strictly to root/owners.', 'find, cat /etc/exports', 'find /etc -writable -type f 2>/dev/null; cat /etc/exports 2>/dev/null'],
+          ['lin-8', 'Permissions & Secrets', 'Audit SSH configs, authorized_keys, history & hardcoded secrets', 'high', 'CIS Linux', 'Check `PermitRootLogin`, `PasswordAuthentication`, private key permissions (600), `.env` files, and leaked creds in logs/history.', 'sshd -T, grep', 'grep -riE "PermitRootLogin|PasswordAuthentication|AllowUsers" /etc/ssh/sshd_config*'],
+          ['lin-9', 'Services & Isolation', 'Inspect internal listening sockets (`localhost` services) & processes', 'medium', 'CIS Linux', 'Identify admin panels, databases, Docker sockets, or debuggers bound locally or running as root unnecessarily.', 'ss, ps', 'ss -tulpn && ps auxf | head -n 40'],
+          ['lin-10', 'Services & Isolation', 'Verify membership in high-privilege groups (docker, lxd, disk, shadow)', 'critical', 'CIS Linux', 'Confirm non-admin users are excluded from groups equivalent to root access (e.g., `docker`, `lxd`, `adm` where sensitive).', 'id, groups', 'ls -la /var/run/docker.sock /var/lib/lxd/unix.socket 2>/dev/null'],
+          ['lin-11', 'Hardening Controls', 'Check MAC (AppArmor/SELinux), firewall (nftables/ufw) & auditd', 'medium', 'CIS Linux', 'Verify mandatory access control is enforcing, host firewall drops unnecessary inbound ports, and audit logs forward centrally.', 'aa-status, sestatus, ufw', 'ufw status verbose 2>/dev/null; (sestatus || aa-status) 2>/dev/null'],
+          ['lin-12', 'Automated Audit', 'Run baseline hardening / Lynis audit for configuration drift', 'low', 'CIS Linux', 'Generate a repeatable compliance snapshot covering sysctl kernel parameters, umask, password hashing, and mount flags (`noexec`, `nosuid`).', 'lynis, linpeas (authorized)', 'lynis audit system --quick --no-colors']
+        ]
+      },
+      {
+        id: 'cloud',
+        name: 'Cloud Security (AWS/Azure/GCP)',
+        short: 'Cloud Security',
+        icon: 'cloud',
+        desc: 'Configuration and architecture assessment for AWS, Microsoft Azure, and Google Cloud Platform aligned with CIS Cloud Benchmarks.',
+        standard: 'CIS AWS/Azure/GCP',
+        items: [
+          ['cld-1', 'IAM & Access', 'Verify root/global-admin account MFA, no access keys & break-glass alerts', 'critical', 'CIS Cloud', 'Confirm root/owner accounts use hardware MFA, carry zero long-lived API keys, and trigger instant alerts on sign-in.', 'ScoutSuite, Prowler', 'aws iam get-account-summary | grep -E "MFA|AccessKeys"'],
+          ['cld-2', 'IAM & Access', 'Audit IAM policies for wildcard `*` permissions & privilege escalation paths', 'critical', 'CIS Cloud', 'Look for `iam:PassRole`, `sts:AssumeRole`, `Action: *`, cross-account trust overly broad conditions, and unused admin roles.', 'Prowler, Cloudsplaining, Pacu', 'aws iam list-policies --scope Local --only-attached'],
+          ['cld-3', 'IAM & Access', 'Check long-lived static access keys, service account keys & rotation age', 'high', 'CIS Cloud', 'Replace static keys with temporary workload federation (OIDC/IRSA/Workload Identity); revoke keys older than 90 days.', 'IAM Credential Report', 'aws iam generate-credential-report && aws iam get-credential-report'],
+          ['cld-4', 'Storage & Data', 'Check object storage buckets (S3 / Blob / GCS) for public access', 'critical', 'CIS Cloud', 'Confirm Block Public Access is enforced at org/account level, bucket policies restrict anonymous list/read/write, and ACLs disabled.', 'Prowler, ScoutSuite', 'aws s3api get-public-access-block --bucket <bucket-name>'],
+          ['cld-5', 'Storage & Data', 'Verify encryption at rest (KMS/CMEK) & versioning on sensitive data', 'high', 'CIS Cloud', 'Ensure buckets, DBs, disks, snapshots, and backups are encrypted with managed keys and enforce TLS-only transport.', 'ScoutSuite, Azure CLI', 'aws ec2 describe-volumes --query "Volumes[?Encrypted==\`false\`].VolumeId"'],
+          ['cld-6', 'Networking', 'Audit security groups / NSGs / firewall rules for 0.0.0.0/0 exposure', 'critical', 'CIS Cloud', 'Confirm SSH (22), RDP (3389), databases, and internal APIs are never exposed globally to the internet; use Bastion/SSM/IAP.', 'Prowler, gcloud', 'aws ec2 describe-security-groups --filters Name=ip-permission.cidr,Values=0.0.0.0/0'],
+          ['cld-7', 'Compute & Metadata', 'Enforce IMDSv2 (AWS) / shielded VMs & restrict metadata access', 'critical', 'MITRE T1552.005', 'Confirm EC2 instances require IMDSv2 hop-limit=1 to mitigate SSRF-based credential theft; restrict overly broad VM roles.', 'AWS CLI', 'aws ec2 describe-instances --query "Reservations[].Instances[].MetadataOptions"'],
+          ['cld-8', 'Compute & Metadata', 'Review serverless functions (Lambda/Functions) env vars, triggers & IAM', 'high', 'OWASP Serverless', 'Check for plaintext secrets in env vars, unauthenticated HTTP function URLs, over-privileged execution roles, and stale runtimes.', 'Prowler, ScoutSuite', 'aws lambda list-functions --query "Functions[].{Name:FunctionName,Role:Role,Runtime:Runtime}"'],
+          ['cld-9', 'Secrets & Logging', 'Check Secrets Manager / Key Vault / Secret Manager usage & rotation', 'high', 'CIS Cloud', 'Verify application secrets are centrally managed with audit logging rather than stored in UserData, launch templates, or Terraform state.', 'trufflehog, Prowler', '# Inspect EC2 UserData & Terraform state buckets for plaintext secrets'],
+          ['cld-10', 'Secrets & Logging', 'Verify CloudTrail / Activity Logs / Cloud Audit Logs & GuardDuty/Defender', 'high', 'CIS Cloud', 'Confirm immutable, multi-region logging flows to an isolated central account with alerting enabled for IAM and network anomalies.', 'AWS/Azure/GCP CLI', 'aws cloudtrail describe-trails --query "trailList[].{Name:Name,MultiRegion:IsMultiRegionTrail}"'],
+          ['cld-11', 'Org & IaC', 'Review multi-account guardrails (SCPs, Azure Policy, Org Policies)', 'medium', 'CIS Cloud', 'Verify preventive guardrails block disabling logs, creating public buckets, deploying unapproved regions, or leaving the org.', 'AWS Organizations', 'aws organizations list-policies --filter SERVICE_CONTROL_POLICY'],
+          ['cld-12', 'Org & IaC', 'Scan Infrastructure-as-Code (Terraform, Bicep, CloudFormation) pre-deploy', 'medium', 'DevSecOps', 'Check IaC repositories for misconfigurations, public resources, open CIDRs, and unencrypted storage before provisioning.', 'checkov, tfsec, trivy', 'trivy config ./terraform/']
+        ]
+      },
+      {
+        id: 'containers-k8s',
+        name: 'Containers & Kubernetes',
+        short: 'Docker & K8s',
+        icon: 'boxes',
+        desc: 'Container image supply chain, runtime isolation, Docker daemon security, and Kubernetes cluster hardening aligned with CIS K8s Benchmark.',
+        standard: 'CIS Docker / K8s',
+        items: [
+          ['k8s-1', 'Image & Supply Chain', 'Scan container images for known OS/library CVEs and secrets', 'high', 'CIS Docker', 'Check base images, pinned SHA digests, minimal distroless/alpine usage, and ensure no private keys or `.env` files are baked into layers.', 'trivy, grype', 'trivy image --severity HIGH,CRITICAL <image:tag>'],
+          ['k8s-2', 'Image & Supply Chain', 'Audit Dockerfiles for non-root USER, healthchecks & multi-stage builds', 'medium', 'CIS Docker', 'Verify containers do not run as UID 0 by default, omit build compilers from final images, and pin package versions.', 'hadolint', 'hadolint Dockerfile'],
+          ['k8s-3', 'Container Runtime', 'Check for `--privileged`, dangerous capabilities & host namespace sharing', 'critical', 'CIS K8s 5.2', 'Verify workloads do not mount `/var/run/docker.sock`, host `/` paths, or enable `hostPID`, `hostNetwork`, `hostIPC`, or `CAP_SYS_ADMIN`.', 'kubectl, kube-bench', 'kubectl get pods -A -o json | jq \'.items[] | select(.spec.containers[].securityContext.privileged==true) | .metadata.name\''],
+          ['k8s-4', 'Container Runtime', 'Verify read-only root filesystem & `allowPrivilegeEscalation: false`', 'high', 'CIS K8s 5.2', 'Ensure pods enforce Pod Security Standards (`restricted` or `baseline`), drop `ALL` Linux capabilities, and use seccomp profiles.', 'kubectl', 'kubectl get ns --show-labels | grep pod-security'],
+          ['k8s-5', 'K8s Control Plane', 'Confirm API server disables anonymous auth & restricts public access', 'critical', 'CIS K8s 1.2', 'Verify Kubernetes API (6443), kubelet (10250), and etcd (2379) require strong auth/mTLS and are not publicly reachable.', 'kube-bench, curl', 'kube-bench run --targets master,node'],
+          ['k8s-6', 'K8s RBAC', 'Audit ClusterRoleBindings, wildcards (`*`) & over-privileged ServiceAccounts', 'critical', 'CIS K8s 5.1', 'Look for `cluster-admin` bindings, `secrets` read access across namespaces, `pods/exec`, `impersonate`, and `bind`/`escalate` verbs.', 'kubectl, kubiscan, rbac-lookup', 'kubectl get clusterrolebindings -o wide | grep cluster-admin'],
+          ['k8s-7', 'K8s RBAC', 'Verify `automountServiceAccountToken: false` on pods not needing API access', 'high', 'CIS K8s 5.1', 'Reduce blast radius after app RCE by preventing unnecessary projected service account JWT mounts inside workload pods.', 'kubectl', 'kubectl get sa -A -o yaml | grep -B2 automountServiceAccountToken'],
+          ['k8s-8', 'Network & Secrets', 'Audit NetworkPolicies (default-deny ingress/egress) & metadata egress', 'high', 'CIS K8s 5.3', 'Ensure sensitive namespaces enforce explicit NetworkPolicies restricting lateral pod-to-pod and cloud IMDS traffic.', 'kubectl', 'kubectl get networkpolicies -A'],
+          ['k8s-9', 'Network & Secrets', 'Check Secrets encryption at rest in etcd & external secret managers', 'high', 'CIS K8s 1.2', 'Verify `EncryptionConfiguration` encrypts etcd secrets (KMS/aescbc) and prefer External Secrets / Vault / CSI drivers.', 'kubectl, audit', '# Confirm encryption-provider-config flag on kube-apiserver'],
+          ['k8s-10', 'Network & Secrets', 'Review Ingress/TLS termination, dashboard exposure & registry auth', 'high', 'CIS K8s', 'Ensure K8s Dashboard, Grafana, Prometheus, and private registries require MFA/SSO and never leak credentials in pod env vars.', 'kubectl', 'kubectl get ingress -A -o wide']
+        ]
+      },
+      {
+        id: 'mobile',
+        name: 'Mobile App Security (Android/iOS)',
+        short: 'Mobile Apps',
+        icon: 'smartphone',
+        desc: 'Static and dynamic testing checklist for Android (APK/AAB) and iOS (IPA) applications mapped to OWASP MASTG / MASVS v2.',
+        standard: 'OWASP MASVS / MASTG',
+        items: [
+          ['mob-1', 'Binary & Static Analysis', 'Decompile APK/IPA to inspect secrets, API keys, endpoints & debug flags', 'high', 'MASVS-RESILIENCE', 'Check strings, resources, BuildConfig, Info.plist, and embedded config files for hardcoded credentials or staging endpoints.', 'jadx, MobSF, apktool', 'jadx-gui app.apk  # Inspect Manifest, BuildConfig & API clients'],
+          ['mob-2', 'Binary & Static Analysis', 'Review AndroidManifest.xml (debuggable, allowBackup, exported components)', 'critical', 'MASVS-PLATFORM', 'Verify `android:debuggable="false"`, backups disabled for sensitive apps, and exported Activities/Services/Providers protected.', 'apktool, aapt2', 'grep -iE "debuggable|allowBackup|exported=\"true\"|usesCleartextTraffic" AndroidManifest.xml'],
+          ['mob-3', 'Binary & Static Analysis', 'Review iOS Info.plist (ATS exceptions, URL schemes, usage descriptions)', 'high', 'MASVS-PLATFORM', 'Confirm App Transport Security (`NSAllowsArbitraryLoads`) is not disabled globally and custom URL schemes validate inputs.', 'plistutil, MobSF', '# Check NSAppTransportSecurity and CFBundleURLTypes in Info.plist'],
+          ['mob-4', 'Data Storage', 'Inspect local storage (SharedPrefs, SQLite, Keychain/Keystore, caches)', 'critical', 'MASVS-STORAGE', 'Ensure tokens, PII, and session secrets use Android Keystore / iOS Keychain (with proper accessibility flags) rather than plaintext files.', 'adb, objection, Frida', 'adb shell run-as <pkg> ls -la /data/data/<pkg>/shared_prefs/'],
+          ['mob-5', 'Data Storage', 'Check logs, clipboard, keyboard cache & app-switcher screenshots', 'medium', 'MASVS-STORAGE', 'Verify sensitive fields suppress logs (`Log.d`), disable clipboard copy on secrets, use `FLAG_SECURE`/blur overlays on backgrounding.', 'adb logcat, manual', 'adb logcat | grep -iE "token|password|bearer|session"'],
+          ['mob-6', 'Network & Crypto', 'Check TLS enforcement, certificate validation & pinning behavior', 'high', 'MASVS-NETWORK', 'Ensure no cleartext HTTP traffic, verify strict cert/hostname checks (no TrustAllManagers), and validate pinning for high-risk apps.', 'Burp, mitmproxy, objection', '# Inspect network_security_config.xml & proxy dynamic traffic'],
+          ['mob-7', 'Network & Crypto', 'Audit cryptographic APIs, hardcoded keys, weak hashes & random generators', 'high', 'MASVS-CRYPTO', 'Flag ECB mode, static IVs/salts, MD5/SHA1 for security purposes, and non-CSPRNG token generation.', 'MobSF, jadx', '# Search for AES/ECB, DES, MD5, SHA-1, SecretKeySpec in source'],
+          ['mob-8', 'Auth & Platform IPC', 'Test backend API endpoints uncovered from the mobile binary', 'critical', 'MASVS-AUTH', 'Apply full API checklist (BOLA, BFLA, JWT, rate limits) to every endpoint used by the mobile client.', 'Burp Suite', '# Never assume hidden mobile client UI enforces server authorization'],
+          ['mob-9', 'Auth & Platform IPC', 'Audit WebViews, JavaScript bridges & deep link / universal link handling', 'high', 'MASVS-PLATFORM', 'Verify `setJavaScriptEnabled`, `setAllowFileAccessFromFileURLs`, `@JavascriptInterface` validation, and deep link param sanitization.', 'jadx, adb', 'adb shell am start -a android.intent.action.VIEW -d "myapp://test"'],
+          ['mob-10', 'Auth & Platform IPC', 'Verify biometric authentication ties to cryptographic keystore objects', 'high', 'MASVS-AUTH', 'Ensure biometrics cannot be bypassed purely by hooking a boolean return value (`true`) instead of unlocking a bound CryptoObject.', 'Frida, objection', '# Confirm BiometricPrompt uses CryptoObject backed by Keystore'],
+          ['mob-11', 'Runtime & Hardening', 'Test root/jailbreak detection, tampering checks & code obfuscation', 'medium', 'MASVS-RESILIENCE', 'Evaluate ProGuard/R8/Swift obfuscation, anti-debugging, binary protections (PIE, ARC, stack canaries), and server-side attestation.', 'checksec, objection, MobSF', '# Use Play Integrity / App Attest server-side for high-value actions']
+        ]
+      },
+      {
+        id: 'wireless',
+        name: 'Wireless & RF Security',
+        short: 'Wireless & RF',
+        icon: 'wifi',
+        desc: 'Enterprise Wi-Fi, WPA2/WPA3, 802.1X/EAP authentication, guest network isolation, and rogue access point resilience.',
+        standard: 'PTES / IEEE 802.11',
+        items: [
+          ['wifi-1', 'Survey & Inventory', 'Perform passive RF survey identifying all authorized vs. rogue SSIDs/BSSIDs', 'high', 'IEEE 802.11', 'Inventory frequencies (2.4/5/6 GHz), channels, encryption modes, vendor OUIs, and signal bleed outside physical premises.', 'Kismet, airodump-ng', 'sudo airodump-ng <monitor_iface> -w site_survey'],
+          ['wifi-2', 'Survey & Inventory', 'Verify no legacy WEP, Open corporate SSIDs, or TKIP ciphers remain', 'critical', 'CIS Wireless', 'Confirm strong WPA2-AES (CCMP) minimum or WPA3-SAE/Enterprise across every corporate and IoT wireless network.', 'Kismet, iw', '# Flag any WEP, TKIP, or unencrypted internal SSID immediately'],
+          ['wifi-3', 'Auth & Enterprise', 'Audit WPA2/WPA3-Enterprise (802.1X / EAP) certificate validation', 'critical', 'IEEE 802.1X', 'Verify client supplicants strictly validate RADIUS server cert CN/SAN and CA chain to block rogue Evil Twin credential capture.', 'eaphammer (authorized), manual', '# Test unmanaged/managed endpoint behavior against untrusted cert'],
+          ['wifi-4', 'Auth & Enterprise', 'Check PSK strength, PMF (802.11w) & WPS status on pre-shared key SSIDs', 'high', 'CIS Wireless', 'Ensure WPS is disabled, passphrases resist offline dictionary testing, and Protected Management Frames (PMF) are enforced.', 'Kismet, AP controller', '# Verify PMF=Required (WPA3) or Capable/Required on WPA2'],
+          ['wifi-5', 'Isolation & Segmentation', 'Verify client-to-client isolation on guest & public wireless SSIDs', 'high', 'CIS Wireless', 'Confirm one guest client cannot ping, ARP-scan, or reach open services on another wireless peer in the same SSID.', 'nmap, ping', '# Test peer reachability between two authorized test laptops on Guest'],
+          ['wifi-6', 'Isolation & Segmentation', 'Verify wireless VLAN segmentation (Guest/IoT cannot reach Corp/Mgmt)', 'critical', 'PCI-DSS / CIS', 'Test routing, DNS leaks, IPv6 reachability, and captive portal bypass from Guest/BYOD SSIDs toward internal networks.', 'nmap, traceroute', '# Verify firewall blocks RFC1918 corp ranges & AP management UI'],
+          ['wifi-7', 'Monitoring & RF Extras', 'Check WIDS/WIPS alerting for rogue APs, evil twins & deauth floods', 'medium', 'CIS Wireless', 'Validate wireless controllers detect spoofed BSSIDs and management-frame anomalies inside the testing window.', 'SOC check', '# Confirm blue team received test alert during authorized window'],
+          ['wifi-8', 'Monitoring & RF Extras', 'Inventory Bluetooth / BLE / Zigbee beacons & non-Wi-Fi peripherals', 'low', 'RF Hygiene', 'Check conference rooms, badges, locks, and medical/IoT devices for weak pairing, unencrypted broadcasts, or default PINs.', 'btmon, nRF Connect', 'bluetoothctl scan on  # Passive discovery inside authorized area']
+        ]
+      },
+      {
+        id: 'iot-hardware',
+        name: 'IoT, Hardware & Embedded',
+        short: 'IoT & Hardware',
+        icon: 'cpu',
+        desc: 'Assessment of embedded devices, smart appliances, OT gateways, firmware images, hardware debug interfaces, and IoT cloud protocols.',
+        standard: 'OWASP IoT Top 10 / ISVS',
+        items: [
+          ['iot-1', 'Hardware & Physical', 'Inspect PCB, IC markings, FCC ID & exposed debug headers (UART/JTAG/SWD)', 'medium', 'OWASP I10', 'Document MCU, flash chips, wireless modules, and test pins to assess whether physical access reveals debug shells or firmware.', 'Multimeter, datasheet lookup', '# Look up FCC ID photos & chip datasheets before probing pins'],
+          ['iot-2', 'Hardware & Physical', 'Verify UART/JTAG/SWD debug ports are disabled or auth-protected in prod', 'high', 'OWASP I10', 'Confirm production units do not drop directly to root shell or expose bootloader bypasses on exposed serial/debug headers.', 'Logic analyzer, minicom', '# Measure TX/RX voltage safely before attaching USB-UART adapter'],
+          ['iot-3', 'Firmware Analysis', 'Analyze firmware image for hardcoded creds, keys, certs & vulnerable libs', 'critical', 'OWASP I1 / I6', 'Extract filesystem (if authorized) and inspect `/etc/shadow`, web UI scripts, API tokens, BusyBox/OpenSSL versions, and debug bins.', 'binwalk, firmwalker, trivy', 'binwalk -Me firmware.bin  # Extract & inspect filesystem offline'],
+          ['iot-4', 'Firmware Analysis', 'Verify firmware update integrity (cryptographic signing & rollback defense)', 'critical', 'OWASP I4', 'Confirm OTA updates occur over TLS, verify digital signatures prior to flashing, and reject tampered or downgraded images.', 'Proxy, manual review', '# Check signature validation in update script/binary & bootloader'],
+          ['iot-5', 'Network & Protocols', 'Scan device interfaces for default credentials, Telnet, FTP & debug HTTP', 'critical', 'OWASP I1 / I2', 'Verify unique per-device passwords, SSH key auth, and removal of insecure legacy management daemons.', 'nmap, manual', 'nmap -p- -sV -sU --top-ports 50 <device_ip>'],
+          ['iot-6', 'Network & Protocols', 'Audit IoT messaging protocols (MQTT, CoAP, Modbus, RTSP) auth & TLS', 'high', 'OWASP I7', 'Check MQTT broker anonymous connect/wildcard `#` subscribe, unencrypted telemetry, unauthenticated RTSP streams, and CoAP auth.', 'mosquitto_sub, nmap', 'mosquitto_sub -h <broker> -p 1883 -t "#" -v  # Should be rejected'],
+          ['iot-7', 'Ecosystem & Privacy', 'Assess companion mobile app & cloud APIs (IDOR across device IDs)', 'critical', 'OWASP I3', 'Verify Device A\'s owner cannot control, view telemetry, or claim Device B by swapping serial numbers, MACs, or UUIDs.', 'Burp Suite, Mobile checklist', '# Test device-binding/onboarding flow for cross-account hijack'],
+          ['iot-8', 'Ecosystem & Privacy', 'Review secure boot, local data wiping & privacy defaults', 'medium', 'OWASP I8 / I9', 'Verify factory reset fully wipes Wi-Fi creds/tokens, minimal telemetry is transmitted, and physical tampering is documented.', 'Device manual, proxy', '# Capture outbound traffic during setup, idle & factory reset']
+        ]
+      },
+      {
+        id: 'social-physical',
+        name: 'Social Engineering & Physical',
+        short: 'Social & Physical',
+        icon: 'users',
+        desc: 'Authorized human-factor readiness, email spoofing defenses, physical perimeter security, badge cloning resistance, and incident reporting drills.',
+        standard: 'PTES / NIST 800-53',
+        items: [
+          ['soc-1', 'Safety & Prep', 'Verify explicit written approval for targets, pretexts & physical sites', 'critical', 'PTES', 'Ensure legal sign-off names permitted buildings, dates, pretext boundaries, and zero harassment/emotional-distress rules.', 'Legal / HR sign-off', '# Keep signed authorization letter physically accessible during site test'],
+          ['soc-2', 'Email & Anti-Phishing', 'Audit SPF, DKIM & DMARC (`p=reject` / `quarantine`) configuration', 'high', 'DMARC / RFC 7489', 'Verify domain email authentication prevents unauthorized external spoofing of executive or IT addresses.', 'dig, mxtoolbox', 'dig TXT _dmarc.example.com +short; dig TXT example.com +short | grep spf'],
+          ['soc-3', 'Email & Anti-Phishing', 'Verify phishing simulation metrics, click vs. report rate & MFA resilience', 'high', 'Security Awareness', 'Measure how quickly employees report suspicious messages to SOC and verify phishing-resistant MFA (FIDO2/WebAuthn) deployment.', 'GoPhish (authorized)', '# Track report-time KPI, not solely punitive click counts'],
+          ['soc-4', 'Email & Anti-Phishing', 'Review vishing / helpdesk identity verification procedures', 'high', 'NIST 800-53', 'Confirm IT helpdesk enforces strict out-of-band callback or multi-factor verification prior to resetting passwords or MFA tokens.', 'Tabletop / authorized call', '# Test SOP adherence without manipulating unauthorized employees'],
+          ['soc-5', 'Physical Security', 'Evaluate perimeter fencing, cameras, exterior lighting & entry locks', 'medium', 'Physical Audit', 'Identify blind spots, propped service doors, exposed cabling boxes, weak hinges, or unattended loading docks.', 'Site walkthrough checklist', '# Document with timestamped photos strictly within approved areas'],
+          ['soc-6', 'Physical Security', 'Test badge access controls, tailgating awareness & visitor escort SOP', 'high', 'Physical Audit', 'Observe whether visitors sign in, receive visible expiring badges, remain escorted, and if staff challenge tailgating politely.', 'Site assessment notes', '# Note RFID frequency/security (legacy 125kHz Prox vs. DESFire EV2/3)'],
+          ['soc-7', 'Physical Security', 'Inspect clean-desk hygiene, shred bins, server rooms & network jacks', 'high', 'ISO 27001', 'Verify unattended workstations auto-lock, passwords aren\'t on sticky notes, Ethernet drops enforce 802.1X/MAC auth, and server racks lock.', 'Walkthrough log', '# Check conference rooms, reception desks, and printer trays'],
+          ['soc-8', 'Physical Security', 'Assess removable media policy (USB drop defense & endpoint blocking)', 'medium', 'CIS Controls', 'Confirm endpoints block untrusted USB HID/mass-storage devices or enforce allowlisting and clear user reporting guidance.', 'Endpoint policy review', '# Never deploy unauthorized malicious USB payloads']
+        ]
+      },
+      {
+        id: 'post-exploit-reporting',
+        name: 'Post-Exploitation & Reporting',
+        short: 'Post-Exploit & Report',
+        icon: 'clipboard-check',
+        desc: 'Evidence integrity, impact validation, CVSS scoring, cleanup verification, executive/technical reporting, and remediation retesting.',
+        standard: 'PTES / CVSS v4.0 / v3.1',
+        items: [
+          ['rep-1', 'Impact & Hygiene', 'Minimize footprint and avoid unnecessary sensitive data exfiltration', 'critical', 'PTES', 'Prove access/impact using the least intrusive evidence possible (e.g., `whoami`, sample masked row count rather than full DB dump).', 'Manual hygiene', '# Redact PII, tokens, hashes & secrets in screenshots/logs'],
+          ['rep-2', 'Impact & Hygiene', 'Maintain complete timeline log of actions, IPs, accounts & artifacts', 'high', 'PTES', 'Track every test account modified, file uploaded, firewall rule toggled, or scheduled item touched to ensure spotless cleanup.', 'Session log', '# Cross-check every created artifact against cleanup checklist'],
+          ['rep-3', 'Scoring & Analysis', 'Score every finding consistently with CVSS v3.1 / v4.0 + business context', 'high', 'CVSS', 'Pair base technical scores with real-world likelihood, compensating controls, and business impact (financial, regulatory, safety).', 'CVSS Calculator', '# Record full vector string alongside severity label'],
+          ['rep-4', 'Scoring & Analysis', 'Identify attack chains & systemic root causes (not just isolated bugs)', 'high', 'PTES', 'Show how chained low/medium issues produce critical impact (e.g., info leak + SSRF + IMDSv1 = cloud admin).', 'Diagram / narrative', '# Group duplicate findings under unified root-cause fixes'],
+          ['rep-5', 'Report Writing', 'Draft Executive Summary for leadership (risk posture, trends, priorities)', 'high', 'PTES', 'Summarize scope, overall risk posture, top strategic risks, positive strengths observed, and phased remediation roadmap without jargon.', 'Report template', '# Lead with business risk & prioritized 30/60/90-day actions'],
+          ['rep-6', 'Report Writing', 'Include reproducible technical steps, affected assets & sanitized PoC', 'critical', 'PTES', 'Provide exact URLs, HTTP requests/responses, timestamps, versions, and masked screenshots so engineers can reproduce quickly.', 'Markdown / PDF', '# Verify a reader unfamiliar with the test can reproduce each step'],
+          ['rep-7', 'Report Writing', 'Write concrete, vendor-specific remediation & verification guidance', 'high', 'PTES', 'Give actionable code/config fixes, links to official standards (OWASP/CIS/NIST), and clear criteria for passing retest.', 'OWASP Cheat Sheets', '# Include both short-term mitigation and permanent fix'],
+          ['rep-8', 'Closeout & Retest', 'Execute complete cleanup & obtain client confirmation of removed artifacts', 'critical', 'PTES', 'Delete temporary test files/shells, revert config changes, confirm test accounts disabled, and clear cached creds from testing host.', 'Cleanup checklist', '# Double-check uploaded files, DB rows & temporary IAM keys'],
+          ['rep-9', 'Closeout & Retest', 'Deliver encrypted final report, run readout debrief & conduct retest', 'high', 'ISO 27001', 'Present findings live to engineering & leadership, securely purge engagement artifacts after retention window, and track retest status.', 'Encrypted delivery', '# Issue Retest Addendum documenting Fixed / Partial / Open status']
+        ]
+      }
+    ];
+
+    /* =====================================================================
+       ICONS (compact inline SVGs)
+       ===================================================================== */
+    const ICONS = {
+      'file-shield': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg>',
+      'radar': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="m12 12 6-6"/></svg>',
+      'network': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>',
+      'globe': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+      'brackets': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>',
+      'server': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>',
+      'terminal': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>',
+      'cloud': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>',
+      'boxes': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>',
+      'smartphone': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2"/><line x1="12" x2="12.01" y1="18" y2="18"/></svg>',
+      'wifi': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" x2="12.01" y1="20" y2="20"/></svg>',
+      'cpu': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>',
+      'users': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+      'clipboard-check': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>'
+    };
+
+    /* =====================================================================
+       STATE & PERSISTENCE
+       ===================================================================== */
+    const STORAGE_KEY = 'secchecklist_state_v1';
+    const DEFAULT_STATE = () => ({
+      engagementName: 'Untitled Engagement',
+      tester: '',
+      statuses: {},     // itemId -> 'done' | 'na' (absent = todo)
+      flags: {},        // itemId -> { severity: 'critical'|'high'|'medium'|'low'|'info', summary: '' }
+      notes: {},        // itemId -> string
+      customItems: []   // { id, domainId, phase, title, priority, standard, objective, tools, cmd }
+    });
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return DEFAULT_STATE();
+        const parsed = JSON.parse(raw);
+        return { ...DEFAULT_STATE(), ...parsed };
+      } catch {
+        return DEFAULT_STATE();
+      }
+    }
+
+    let state = loadState();
+    let activeView = 'overview'; // 'overview' | 'all' | 'findings' | domainId
+    let searchQuery = '';
+    let filterStatus = 'all';
+    let filterPriority = 'all';
+    const expandedItems = new Set();
+    const collapsedPhases = new Set();
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+    }
+
+    /* =====================================================================
+       DATA HELPERS
+       ===================================================================== */
+    function normalizeItem(domainId, t) {
+      return {
+        id: t[0], domainId, phase: t[1], title: t[2], priority: t[3],
+        standard: t[4], objective: t[5], tools: t[6], cmd: t[7], custom: false
+      };
+    }
+
+    const itemCache = new Map();
+    function builtInItems(d) {
+      if (!itemCache.has(d.id)) itemCache.set(d.id, d.items.map(t => normalizeItem(d.id, t)));
+      return itemCache.get(d.id);
+    }
+    function refreshRow(row, id) {
+      const it = getAllItems().find(i => i.id === id);
+      if (!row || !it) return render();
+      const t = document.createElement('template');
+      t.innerHTML = renderChecklistItem(it, !!row.dataset.tag).trim();
+      const next = t.content.firstElementChild;
+      row.replaceWith(next);
+      bindChecklistEvents(next);
+    }
+    function getAllItems() {
+      const builtIn = DOMAINS.flatMap(d => builtInItems(d));
+      const custom = (state.customItems || []).map(c => ({ ...c, custom: true }));
+      return [...builtIn, ...custom];
+    }
+
+    function getDomainItems(domainId) {
+      const d = DOMAINS.find(x => x.id === domainId);
+      if (!d) return [];
+      const builtIn = builtInItems(d);
+      const custom = (state.customItems || []).filter(c => c.domainId === domainId).map(c => ({ ...c, custom: true }));
+      return [...builtIn, ...custom];
+    }
+
+    function getDomainById(id) { return DOMAINS.find(d => d.id === id); }
+
+    function computeStats(items) {
+      let total = items.length, done = 0, na = 0, flagged = 0;
+      items.forEach(it => {
+        const s = state.statuses[it.id];
+        if (s === 'done') done++;
+        else if (s === 'na') na++;
+        if (state.flags[it.id]) flagged++;
+      });
+      const applicable = Math.max(0, total - na);
+      const pct = applicable === 0 ? (total > 0 ? 100 : 0) : Math.round((done / applicable) * 100);
+      return { total, done, na, applicable, remaining: applicable - done, flagged, pct };
+    }
+
+    function matchesFilters(item) {
+      const s = state.statuses[item.id] || 'todo';
+      const isFlagged = !!state.flags[item.id];
+      if (filterStatus === 'remaining' && s !== 'todo') return false;
+      if (filterStatus === 'done' && s !== 'done') return false;
+      if (filterStatus === 'na' && s !== 'na') return false;
+      if (filterStatus === 'flagged' && !isFlagged) return false;
+      if (filterPriority !== 'all' && item.priority !== filterPriority) return false;
+      if (searchQuery.trim()) {
+        const q = searchQuery.toLowerCase().trim();
+        const domainName = (getDomainById(item.domainId)?.name || '').toLowerCase();
+        const hay = `${item.title} ${item.phase} ${item.standard} ${item.objective} ${item.tools} ${item.cmd} ${state.notes[item.id] || ''} ${domainName}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    }
+
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    function priorityBadge(p) {
+      const map = {
+        critical: ['badge-critical', 'Critical'],
+        high: ['badge-high', 'High'],
+        medium: ['badge-medium', 'Medium'],
+        low: ['badge-low', 'Low'],
+        info: ['badge-std', 'Info']
+      };
+      const [cls, label] = map[p] || map.low;
+      return `<span class="inline-flex items-center px-1.5 py-0.5 rounded text-xs font-medium leading-none ${cls}">${label}</span>`;
+    }
+
+    /* =====================================================================
+       TOASTS
+       ===================================================================== */
+    function showToast(msg, actionLabel, onAction) {
+      const root = document.getElementById('toast-root');
+      const el = document.createElement('div');
+      el.className = 'pointer-events-auto surface-card shadow-lg rounded-lg px-3.5 py-2.5 flex items-center gap-3 text-xs animate-in';
+      el.innerHTML = `<span class="text-[var(--foreground)]">${esc(msg)}</span>`;
+      if (actionLabel && onAction) {
+        const btn = document.createElement('button');
+        btn.className = 'font-semibold text-[var(--primary)] hover:underline shrink-0';
+        btn.textContent = actionLabel;
+        btn.onclick = () => { onAction(); el.remove(); };
+        el.appendChild(btn);
+      }
+      root.appendChild(el);
+      setTimeout(() => el.remove(), actionLabel ? 5000 : 2400);
+    }
+
+    /* =====================================================================
+       SIDEBAR RENDER
+       ===================================================================== */
+    function renderSidebar() {
+      const all = getAllItems();
+      const overall = computeStats(all);
+      document.getElementById('sidebar-overall-pct').textContent = `${overall.pct}%`;
+      const bar = document.getElementById('sidebar-overall-bar');
+      bar.style.width = `${overall.pct}%`;
+      bar.classList.toggle('progress-fill-done', overall.pct === 100 && overall.applicable > 0);
+      document.getElementById('sidebar-overall-counts').textContent = `${overall.done} / ${overall.applicable} checks${overall.na ? ` (${overall.na} N/A)` : ''}`;
+
+      const fBadge = document.getElementById('sidebar-findings-badge');
+      fBadge.textContent = `${overall.flagged} finding${overall.flagged === 1 ? '' : 's'}`;
+      fBadge.classList.toggle('hidden', overall.flagged === 0);
+
+      document.getElementById('nav-count-domains').textContent = String(DOMAINS.length);
+      document.getElementById('nav-count-all').textContent = String(all.length);
+      const navF = document.getElementById('nav-count-findings');
+      navF.textContent = String(overall.flagged);
+      navF.className = `px-1.5 py-0.5 rounded-md text-xs tabular-nums font-mono ${overall.flagged > 0 ? 'badge-critical' : 'badge-low'}`;
+
+      // Active state on primary views + mobile tabs
+      document.querySelectorAll('[data-nav-view]').forEach(btn => {
+        const isActive = btn.dataset.navView === activeView;
+        btn.classList.toggle('nav-active', isActive && !btn.classList.contains('mobile-tab'));
+        if (btn.classList.contains('mobile-tab')) {
+          btn.style.backgroundColor = isActive ? 'var(--primary)' : '';
+          btn.style.color = isActive ? 'var(--primary-foreground)' : '';
+          btn.style.borderColor = isActive ? 'var(--primary)' : '';
+        }
+      });
+
+      const list = document.getElementById('sidebar-domain-list');
+      list.innerHTML = DOMAINS.map(d => {
+        const st = computeStats(getDomainItems(d.id));
+        const active = activeView === d.id;
+        return `
+          <button data-domain="${d.id}" class="w-full flex flex-col gap-1 px-2.5 py-2 rounded-lg text-left transition-colors ${active ? 'nav-active' : 'surface-hover'}">
+            <div class="flex items-center justify-between gap-2 w-full">
+              <span class="flex items-center gap-2 min-w-0 text-xs">
+                <span class="nav-icon shrink-0 ${active ? '' : 'text-[var(--muted-foreground)]'}">${ICONS[d.icon] || ''}</span>
+                <span class="truncate ${active ? 'font-semibold' : 'font-medium'}">${esc(d.short)}</span>
+              </span>
+              <span class="flex items-center gap-1.5 shrink-0">
+                ${st.flagged ? `<span class="w-1.5 h-1.5 rounded-full" style="background-color: var(--error);" title="${st.flagged} flagged finding(s)"></span>` : ''}
+                <span class="text-xs font-mono tabular-nums text-[var(--muted-foreground)]">${st.done}/${st.applicable}</span>
+              </span>
+            </div>
+            <div class="progress-track h-1 w-full">
+              <div class="progress-fill h-full ${st.pct === 100 && st.applicable > 0 ? 'progress-fill-done' : ''}" style="width: ${st.pct}%"></div>
+            </div>
+          </button>`;
+      }).join('');
+
+      list.querySelectorAll('[data-domain]').forEach(btn => {
+        btn.addEventListener('click', () => navigate(btn.dataset.domain));
+      });
+    }
+
+    function navigate(view) {
+      activeView = view;
+      closeMobileSidebar();
+      render();
+      window.scrollTo(0, 0);
+    }
+
+    /* =====================================================================
+       MAIN VIEWS
+       ===================================================================== */
+    function render() {
+      renderSidebar();
+      const main = document.getElementById('main-content');
+      main.classList.toggle('no-anim', main.dataset.view === activeView);
+      main.dataset.view = activeView;
+      const hasActiveSearchOrFilter = searchQuery.trim() !== '' || filterStatus !== 'all' || filterPriority !== 'all';
+
+      // When user searches from overview, seamlessly show matching items across all domains
+      if (activeView === 'overview' && hasActiveSearchOrFilter) {
+        main.innerHTML = renderAllChecklistsView(true);
+        bindChecklistEvents(main);
+        return;
+      }
+
+      if (activeView === 'overview') {
+        main.innerHTML = renderOverview();
+        bindOverviewEvents(main);
+      } else if (activeView === 'findings') {
+        main.innerHTML = renderFindingsView();
+        bindFindingsEvents(main);
+      } else if (activeView === 'all') {
+        main.innerHTML = renderAllChecklistsView(false);
+        bindChecklistEvents(main);
+      } else {
+        main.innerHTML = renderDomainView(activeView);
+        bindChecklistEvents(main);
+      }
+    }
+
+    function renderOverview() {
+      const all = getAllItems();
+      const st = computeStats(all);
+      const byPrio = ['critical', 'high', 'medium', 'low'].map(p => {
+        const sub = all.filter(i => i.priority === p);
+        return { p, ...computeStats(sub) };
+      });
+      const flaggedItems = all.filter(i => !!state.flags[i.id]);
+      const critFindings = flaggedItems.filter(i => state.flags[i.id]?.severity === 'critical').length;
+
+      return `
+        <section class="space-y-4 animate-in">
+          <!-- Header & Engagement Profile -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="space-y-1.5 min-w-0">
+              <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight leading-tight">Ethical Hacking Checklists</h1>
+              <p class="text-sm text-[var(--muted-foreground)] max-w-2xl">
+                End-to-end interactive methodology covering ${DOMAINS.length} security domains and ${all.length} actionable checks mapped to OWASP, PTES, NIST, CIS, and MITRE ATT&amp;CK.
+              </p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button id="ov-open-all" class="px-3.5 py-2 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity">
+                Browse All ${all.length} Checks
+              </button>
+              <button id="ov-open-findings" class="px-3.5 py-2 rounded-lg text-xs font-medium surface-subtle surface-hover transition-colors">
+                Findings (${flaggedItems.length})
+              </button>
+            </div>
+          </div>
+
+          <!-- Engagement Bar -->
+          <div class="surface-card rounded-xl p-4 flex flex-col sm:flex-row sm:items-center gap-4">
+            <div class="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-3 min-w-0">
+              <label class="block space-y-1 min-w-0">
+                <span class="text-xs font-medium text-[var(--muted-foreground)]">Engagement / Target Name</span>
+                <input id="eng-name-input" type="text" value="${esc(state.engagementName)}" placeholder="e.g., Acme Corp Q4 Web & AD"
+                  class="w-full px-3 py-1.5 rounded-lg text-xs sm:text-sm bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:border-[var(--primary)]" />
+              </label>
+              <label class="block space-y-1 min-w-0">
+                <span class="text-xs font-medium text-[var(--muted-foreground)]">Lead Tester / Team</span>
+                <input id="eng-tester-input" type="text" value="${esc(state.tester)}" placeholder="e.g., Your Name / Red Team"
+                  class="w-full px-3 py-1.5 rounded-lg text-xs sm:text-sm bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:border-[var(--primary)]" />
+              </label>
+            </div>
+            <div class="sm:border-l sm:border-[var(--border)] sm:pl-4 flex items-center gap-3 shrink-0">
+              <div>
+                <div class="text-xs text-[var(--muted-foreground)]">Completion</div>
+                <div class="text-xl font-semibold tabular-nums font-mono leading-tight">${st.pct}%</div>
+              </div>
+              <div class="w-24 sm:w-28 space-y-1.5">
+                <div class="progress-track h-2 w-full">
+                  <div class="progress-fill h-full ${st.pct === 100 ? 'progress-fill-done' : ''}" style="width: ${st.pct}%"></div>
+                </div>
+                <div class="text-xs text-[var(--muted-foreground)] tabular-nums">${st.done} of ${st.applicable} done</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compact Metrics Row -->
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+            ${byPrio.map(x => {
+              const colorVar = x.p === 'critical' ? 'var(--error)' : x.p === 'high' ? 'var(--warning)' : x.p === 'medium' ? 'var(--link)' : 'var(--muted-foreground)';
+              return `
+                <button data-jump-prio="${x.p}" class="surface-card rounded-xl p-3.5 text-left surface-hover transition-colors space-y-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-medium capitalize text-[var(--muted-foreground)]">${x.p} priority</span>
+                    <span class="w-2 h-2 rounded-full" style="background-color: ${colorVar}"></span>
+                  </div>
+                  <div class="flex items-baseline justify-between gap-2">
+                    <span class="text-lg font-semibold font-mono tabular-nums">${x.done}<span class="text-xs font-normal text-[var(--muted-foreground)]">/${x.applicable}</span></span>
+                    <span class="text-xs font-mono tabular-nums text-[var(--muted-foreground)]">${x.pct}%</span>
+                  </div>
+                  <div class="progress-track h-1 w-full">
+                    <div class="h-full rounded-full transition-all" style="width: ${x.pct}%; background-color: ${colorVar}"></div>
+                  </div>
+                </button>`;
+            }).join('')}
+          </div>
+
+          ${flaggedItems.length ? `
+          <div class="rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-2 text-xs" style="background-color: color-mix(in srgb, var(--error) 8%, transparent); border: 1px solid color-mix(in srgb, var(--error) 22%, transparent);">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="font-semibold text-[var(--error)]">${flaggedItems.length} active finding${flaggedItems.length === 1 ? '' : 's'} flagged</span>
+              ${critFindings ? `<span class="text-[var(--muted-foreground)]">(${critFindings} critical)</span>` : ''}
+            </div>
+            <button id="ov-banner-findings" class="font-semibold text-[var(--error)] hover:underline">Review &amp; export findings →</button>
+          </div>` : ''}
+        </section>
+
+        <!-- Domain Grid -->
+        <section class="space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-base font-semibold tracking-tight">Testing Domains</h2>
+            <span class="text-xs text-[var(--muted-foreground)]">Select any domain to open its checklist</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+            ${DOMAINS.map(d => {
+              const items = getDomainItems(d.id);
+              const ds = computeStats(items);
+              return `
+                <button data-open-domain="${d.id}" class="surface-card domain-card rounded-xl p-4 text-left flex flex-col gap-3 transition-all surface-hover group">
+                  <div class="flex items-start justify-between gap-2">
+                    <div class="w-9 h-9 rounded-lg flex items-center justify-center shrink-0" style="background-color: color-mix(in srgb, var(--primary) 11%, transparent); color: var(--primary);">
+                      ${ICONS[d.icon] || ''}
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      ${ds.flagged ? `<span class="px-1.5 py-0.5 rounded text-xs font-medium badge-critical">${ds.flagged} flagged</span>` : ''}
+                      <span class="text-xs font-mono tabular-nums font-semibold ${ds.pct === 100 && ds.applicable > 0 ? 'text-[var(--success)]' : 'text-[var(--muted-foreground)]'}">${ds.pct}%</span>
+                    </div>
+                  </div>
+                  <div class="space-y-1 flex-1 min-w-0">
+                    <h3 class="text-sm font-semibold leading-snug group-hover:text-[var(--primary)] transition-colors">${esc(d.name)}</h3>
+                    <p class="text-xs text-[var(--muted-foreground)] line-clamp-2 leading-relaxed">${esc(d.desc)}</p>
+                  </div>
+                  <div class="space-y-1.5 pt-1">
+                    <div class="progress-track h-1.5 w-full">
+                      <div class="progress-fill h-full ${ds.pct === 100 && ds.applicable > 0 ? 'progress-fill-done' : ''}" style="width: ${ds.pct}%"></div>
+                    </div>
+                    <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)] gap-2">
+                      <span class="truncate">${esc(d.standard)}</span>
+                      <span class="font-mono tabular-nums shrink-0">${ds.done}/${ds.applicable}</span>
+                    </div>
+                  </div>
+                </button>`;
+            }).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderDomainView(domainId) {
+      const domain = getDomainById(domainId);
+      if (!domain) return renderOverview();
+      const allDomainItems = getDomainItems(domainId);
+      const st = computeStats(allDomainItems);
+      const filtered = allDomainItems.filter(matchesFilters);
+
+      const dIdx = DOMAINS.findIndex(d => d.id === domainId);
+      const prevD = dIdx > 0 ? DOMAINS[dIdx - 1] : null;
+      const nextD = dIdx < DOMAINS.length - 1 ? DOMAINS[dIdx + 1] : null;
+
+      // Group filtered items by phase
+      const phaseOrder = [];
+      const phaseMap = new Map();
+      filtered.forEach(it => {
+        if (!phaseMap.has(it.phase)) { phaseMap.set(it.phase, []); phaseOrder.push(it.phase); }
+        phaseMap.get(it.phase).push(it);
+      });
+
+      return `
+        <section class="space-y-5 animate-in">
+          <!-- Domain Header -->
+          <div class="surface-card rounded-xl p-5 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+              <div class="flex items-start gap-3.5 min-w-0">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 mt-0.5" style="background-color: color-mix(in srgb, var(--primary) 13%, transparent); color: var(--primary);">
+                  ${ICONS[domain.icon] || ''}
+                </div>
+                <div class="space-y-1 min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h1 class="text-xl sm:text-2xl font-semibold tracking-tight">${esc(domain.name)}</h1>
+                    <span class="px-2 py-0.5 rounded text-xs font-medium badge-std">${esc(domain.standard)}</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-[var(--muted-foreground)] max-w-2xl leading-relaxed">${esc(domain.desc)}</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button data-domain-checkall="${domain.id}" class="px-2.5 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover transition-colors">Check All</button>
+                <button data-domain-clearall="${domain.id}" class="px-2.5 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover text-[var(--muted-foreground)] transition-colors">Clear</button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5 pt-1">
+              <div class="flex items-center justify-between text-xs tabular-nums">
+                <span class="text-[var(--muted-foreground)]">
+                  <strong class="text-[var(--foreground)] font-semibold">${st.done}</strong> completed · ${st.remaining} remaining${st.na ? ` · ${st.na} N/A` : ''}${st.flagged ? ` · <span class="text-[var(--error)] font-medium">${st.flagged} finding${st.flagged === 1 ? '' : 's'}</span>` : ''}
+                </span>
+                <span class="font-mono font-semibold">${st.pct}%</span>
+              </div>
+              <div class="progress-track h-2 w-full">
+                <div class="progress-fill h-full ${st.pct === 100 && st.applicable > 0 ? 'progress-fill-done' : ''}" style="width: ${st.pct}%"></div>
+              </div>
+            </div>
+          </div>
+
+          ${filtered.length === 0 ? renderEmptyFiltered() : phaseOrder.map(phase => {
+            const pItems = phaseMap.get(phase);
+            const pKey = `${domainId}::${phase}`;
+            const isCollapsed = collapsedPhases.has(pKey);
+            const pStats = computeStats(pItems);
+            return renderPhaseCard(domainId, phase, pKey, pItems, pStats, isCollapsed);
+          }).join('')}
+
+          <!-- Prev / Next Domain Nav -->
+          <div class="no-print flex items-center justify-between gap-3 pt-2">
+            ${prevD ? `
+              <button data-nav-domain="${prevD.id}" class="flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-medium surface-subtle surface-hover transition-colors">
+                <span>←</span>
+                <span class="truncate max-w-[160px] sm:max-w-none">${esc(prevD.short)}</span>
+              </button>` : `<div></div>`}
+            ${nextD ? `
+              <button data-nav-domain="${nextD.id}" class="flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-medium surface-subtle surface-hover transition-colors">
+                <span class="truncate max-w-[160px] sm:max-w-none">${esc(nextD.short)}</span>
+                <span>→</span>
+              </button>` : `<div></div>`}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderAllChecklistsView(fromOverviewSearch) {
+      const all = getAllItems();
+      const filtered = all.filter(matchesFilters);
+      const st = computeStats(all);
+
+      const grouped = new Map();
+      filtered.forEach(it => {
+        if (!grouped.has(it.domainId)) grouped.set(it.domainId, []);
+        grouped.get(it.domainId).push(it);
+      });
+
+      return `
+        <section class="space-y-5 animate-in">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div class="space-y-1">
+              <h1 class="text-xl sm:text-2xl font-semibold tracking-tight">${fromOverviewSearch ? 'Search Results' : 'All Ethical Hacking Checklists'}</h1>
+              <p class="text-xs sm:text-sm text-[var(--muted-foreground)] tabular-nums">
+                Showing ${filtered.length} of ${all.length} checks across ${grouped.size} domain${grouped.size === 1 ? '' : 's'} · ${st.done}/${st.applicable} completed overall
+              </p>
+            </div>
+            ${(searchQuery || filterStatus !== 'all' || filterPriority !== 'all') ? `
+              <button id="btn-clear-filters" class="px-3 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover text-[var(--link)] shrink-0">Reset filters</button>` : ''}
+          </div>
+
+          ${filtered.length === 0 ? renderEmptyFiltered() : Array.from(grouped.entries()).map(([dId, items]) => {
+            const d = getDomainById(dId);
+            const pKey = `all::${dId}`;
+            const isCollapsed = collapsedPhases.has(pKey);
+            const pStats = computeStats(items);
+            return renderPhaseCard(dId, d ? d.name : dId, pKey, items, pStats, isCollapsed, true);
+          }).join('')}
+        </section>
+      `;
+    }
+
+    function renderPhaseCard(domainId, heading, pKey, items, pStats, isCollapsed, isDomainHeading = false) {
+      return `
+        <div class="surface-card rounded-xl overflow-hidden">
+          <div class="flex items-center justify-between gap-3 px-4 py-3 border-b ${isCollapsed ? 'border-transparent' : 'border-[var(--border)]'} surface-hover cursor-pointer" data-toggle-phase="${esc(pKey)}">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <svg class="shrink-0 text-[var(--muted-foreground)] transition-transform ${isCollapsed ? '-rotate-90' : ''}" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+              <h2 class="text-sm font-semibold truncate">${esc(heading)}</h2>
+              <span class="text-xs font-mono tabular-nums text-[var(--muted-foreground)] shrink-0">${pStats.done}/${pStats.applicable}</span>
+              ${pStats.flagged ? `<span class="px-1.5 py-0.5 rounded text-xs font-medium badge-critical shrink-0">${pStats.flagged}</span>` : ''}
+            </div>
+            ${isDomainHeading ? `
+              <button data-jump-domain="${domainId}" class="text-xs text-[var(--link)] hover:underline shrink-0 font-medium" onclick="event.stopPropagation()">Open domain</button>` :
+              `<div class="flex items-center gap-2 shrink-0" onclick="event.stopPropagation()">
+                 <button data-phase-checkall="${esc(pKey)}" class="text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)] font-medium">All</button>
+                 <span class="text-[var(--border)]">|</span>
+                 <button data-phase-clearall="${esc(pKey)}" class="text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)] font-medium">None</button>
+               </div>`}
+          </div>
+          <div class="phase-body divide-y divide-[var(--border)] ${isCollapsed ? 'hidden' : ''}">
+            ${items.map(it => renderChecklistItem(it, isDomainHeading)).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderChecklistItem(it, showPhaseTag = false) {
+      const status = state.statuses[it.id] || 'todo';
+      const flag = state.flags[it.id];
+      const note = state.notes[it.id] || '';
+      const isOpen = expandedItems.has(it.id);
+
+      return `
+        <div class="px-4 py-3 transition-colors ${status === 'na' ? 'opacity-65' : ''}" data-item-row="${esc(it.id)}" data-tag="${showPhaseTag ? 1 : ''}">
+          <div class="flex items-start gap-3">
+            <!-- Checkbox -->
+            <button type="button" class="chk-btn mt-0.5" data-toggle-done="${esc(it.id)}" data-state="${status}"
+              aria-label="${status === 'done' ? 'Mark incomplete' : 'Mark complete'}: ${esc(it.title)}">
+              ${status === 'done' ? '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>' : ''}
+              ${status === 'na' ? '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" x2="19" y1="12" y2="12"/></svg>' : ''}
+            </button>
+
+            <!-- Content -->
+            <div class="flex-1 min-w-0 space-y-1.5">
+              <div class="flex items-start justify-between gap-2">
+                <button type="button" class="text-left text-sm leading-snug font-medium hover:text-[var(--primary)] transition-colors ${status === 'done' ? 'line-through text-[var(--muted-foreground)]' : ''} ${status === 'na' ? 'line-through text-[var(--muted-foreground)]' : ''}"
+                  data-toggle-expand="${esc(it.id)}">
+                  ${esc(it.title)}
+                </button>
+                <!-- Quick action icons -->
+                <div class="no-print flex items-center gap-1 shrink-0 -mt-0.5">
+                  <button type="button" data-flag-item="${esc(it.id)}" title="${flag ? 'Edit finding' : 'Flag as finding'}" aria-label="Flag as finding"
+                    class="p-1.5 rounded-md transition-colors ${flag ? 'flag-active' : 'text-[var(--muted-foreground)] surface-hover'}">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="${flag ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+                  </button>
+                  <button type="button" data-na-item="${esc(it.id)}" title="${status === 'na' ? 'Restore item' : 'Mark as N/A'}" aria-label="Toggle N/A"
+                    class="px-1.5 py-1 rounded-md text-xs font-medium transition-colors ${status === 'na' ? 'na-active' : 'text-[var(--muted-foreground)] surface-hover'}">
+                    N/A
+                  </button>
+                  ${it.custom ? `
+                    <button type="button" data-delete-custom="${esc(it.id)}" title="Delete custom check" aria-label="Delete custom check"
+                      class="p-1.5 rounded-md text-[var(--muted-foreground)] hover:text-[var(--error)] surface-hover transition-colors">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+                    </button>` : ''}
+                  <button type="button" data-toggle-expand="${esc(it.id)}" title="Details & notes" aria-label="Toggle details"
+                    class="p-1.5 rounded-md text-[var(--muted-foreground)] surface-hover transition-transform ${isOpen ? 'rotate-180' : ''}">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Meta Badges -->
+              <div class="flex flex-wrap items-center gap-1.5">
+                ${priorityBadge(it.priority)}
+                ${it.standard ? `<span class="px-1.5 py-0.5 rounded text-xs badge-std">${esc(it.standard)}</span>` : ''}
+                ${showPhaseTag ? `<span class="px-1.5 py-0.5 rounded text-xs badge-std">${esc(it.phase)}</span>` : ''}
+                ${it.custom ? `<span class="px-1.5 py-0.5 rounded text-xs badge-medium">Custom</span>` : ''}
+                ${flag ? `<span class="px-1.5 py-0.5 rounded text-xs font-medium badge-critical">Finding: ${esc(flag.severity.toUpperCase())}</span>` : ''}
+                ${note.trim() ? `<span class="px-1.5 py-0.5 rounded text-xs badge-success">Has notes</span>` : ''}
+              </div>
+
+              <!-- Expanded Details & Field Notes -->
+              ${isOpen ? `
+                <div class="details mt-3 pt-3 border-t border-[var(--border)] space-y-3 text-xs animate-in">
+                  ${it.objective ? `
+                    <div class="space-y-1">
+                      <div class="font-semibold text-[var(--foreground)]">Objective &amp; What to Check</div>
+                      <p class="text-[var(--muted-foreground)] leading-relaxed">${esc(it.objective)}</p>
+                    </div>` : ''}
+
+                  ${it.tools ? `
+                    <div class="flex flex-wrap items-center gap-1.5">
+                      <span class="font-semibold text-[var(--foreground)] mr-1">Tools / Methods:</span>
+                      ${it.tools.split(',').map(t => `<span class="px-2 py-0.5 rounded-md cmd-box font-mono">${esc(t.trim())}</span>`).join('')}
+                    </div>` : ''}
+
+                  ${it.cmd ? `
+                    <div class="space-y-1">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-semibold text-[var(--foreground)]">Reference Command / Audit Note</span>
+                        <button type="button" data-copy-cmd="${esc(it.cmd)}" class="text-[var(--link)] hover:underline font-medium">Copy</button>
+                      </div>
+                      <pre class="cmd-box rounded-lg px-3 py-2 font-mono overflow-x-auto leading-relaxed">${esc(it.cmd)}</pre>
+                    </div>` : ''}
+
+                  ${flag && flag.summary ? `
+                    <div class="rounded-lg px-3 py-2 space-y-0.5" style="background-color: color-mix(in srgb, var(--error) 8%, transparent); border: 1px solid color-mix(in srgb, var(--error) 22%, transparent);">
+                      <div class="font-semibold text-[var(--error)]">Flagged Finding (${esc(flag.severity)})</div>
+                      <p class="text-[var(--foreground)]">${esc(flag.summary)}</p>
+                    </div>` : ''}
+
+                  <label class="block space-y-1">
+                    <span class="font-semibold text-[var(--foreground)]">Field Notes &amp; Evidence (auto-saved)</span>
+                    <textarea data-note-input="${esc(it.id)}" rows="2" placeholder="Record target hosts, observations, timestamps, or evidence filenames..."
+                      class="w-full rounded-lg px-3 py-2 text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:border-[var(--primary)] resize-y">${esc(note)}</textarea>
+                  </label>
+                </div>` : ''}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderFindingsView() {
+      const all = getAllItems();
+      const sevOrder = { critical: 0, high: 1, medium: 2, low: 3, info: 4 };
+      const items = all
+        .filter(it => !!state.flags[it.id])
+        .filter(it => {
+          if (filterPriority !== 'all' && state.flags[it.id].severity !== filterPriority) return false;
+          if (searchQuery.trim()) {
+            const q = searchQuery.toLowerCase();
+            const f = state.flags[it.id];
+            return `${it.title} ${f.summary || ''} ${state.notes[it.id] || ''} ${it.standard}`.toLowerCase().includes(q);
+          }
+          return true;
+        })
+        .sort((a, b) => (sevOrder[state.flags[a.id].severity] ?? 9) - (sevOrder[state.flags[b.id].severity] ?? 9));
+
+      const counts = { critical: 0, high: 0, medium: 0, low: 0, info: 0 };
+      all.forEach(it => { if (state.flags[it.id]) counts[state.flags[it.id].severity] = (counts[state.flags[it.id].severity] || 0) + 1; });
+
+      return `
+        <section class="space-y-5 animate-in">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div class="space-y-1">
+              <h1 class="text-xl sm:text-2xl font-semibold tracking-tight">Flagged Findings</h1>
+              <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+                Consolidated issues discovered during <strong class="text-[var(--foreground)] font-medium">${esc(state.engagementName)}</strong>, sorted by severity.
+              </p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button id="btn-export-findings-md" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity">
+                Export Markdown Report
+              </button>
+              <button onclick="window.print()" class="no-print px-3 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover transition-colors">
+                Print / PDF
+              </button>
+            </div>
+          </div>
+
+          <!-- Severity Summary -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+            ${['critical', 'high', 'medium', 'low', 'info'].map(s => `
+              <div class="surface-card rounded-xl p-3 flex items-center justify-between gap-2">
+                ${priorityBadge(s)}
+                <span class="text-lg font-mono font-semibold tabular-nums">${counts[s] || 0}</span>
+              </div>`).join('')}
+          </div>
+
+          ${items.length === 0 ? `
+            <div class="surface-card rounded-xl p-10 text-center space-y-2">
+              <div class="text-sm font-semibold">No findings flagged yet</div>
+              <p class="text-xs text-[var(--muted-foreground)] max-w-md mx-auto">
+                Open any checklist domain and click the flag icon next to a check to record a vulnerability, severity rating, and brief summary here.
+              </p>
+              <div class="pt-2">
+                <button id="btn-goto-web" class="px-3.5 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover text-[var(--link)]">Go to Web App Checklist</button>
+              </div>
+            </div>
+          ` : `
+            <div class="space-y-3">
+              ${items.map(it => {
+                const f = state.flags[it.id];
+                const d = getDomainById(it.domainId);
+                const note = state.notes[it.id] || '';
+                return `
+                  <div class="surface-card rounded-xl p-4 space-y-2.5">
+                    <div class="flex flex-wrap items-start justify-between gap-2">
+                      <div class="space-y-1 min-w-0">
+                        <div class="flex flex-wrap items-center gap-2">
+                          ${priorityBadge(f.severity)}
+                          <span class="text-xs text-[var(--muted-foreground)]">${esc(d ? d.short : it.domainId)} · ${esc(it.phase)}</span>
+                          ${it.standard ? `<span class="px-1.5 py-0.5 rounded text-xs badge-std">${esc(it.standard)}</span>` : ''}
+                        </div>
+                        <h3 class="text-sm font-semibold leading-snug">${esc(it.title)}</h3>
+                      </div>
+                      <div class="no-print flex items-center gap-1.5 shrink-0">
+                        <button data-edit-flag="${esc(it.id)}" class="px-2.5 py-1 rounded-md text-xs font-medium surface-subtle surface-hover">Edit</button>
+                        <button data-remove-flag="${esc(it.id)}" class="px-2.5 py-1 rounded-md text-xs font-medium surface-subtle hover:text-[var(--error)]">Remove</button>
+                      </div>
+                    </div>
+                    ${f.summary ? `<p class="text-xs sm:text-sm text-[var(--foreground)] leading-relaxed">${esc(f.summary)}</p>` : ''}
+                    ${note.trim() ? `
+                      <div class="cmd-box rounded-lg px-3 py-2 text-xs font-mono whitespace-pre-wrap">${esc(note)}</div>` : ''}
+                  </div>`;
+              }).join('')}
+            </div>
+          `}
+        </section>
+      `;
+    }
+
+    function renderEmptyFiltered() {
+      return `
+        <div class="surface-card rounded-xl p-10 text-center space-y-2">
+          <div class="text-sm font-semibold">No checklist items match your filters</div>
+          <p class="text-xs text-[var(--muted-foreground)]">Try adjusting your search query, status filter, or priority filter.</p>
+          <div class="pt-2">
+            <button id="btn-empty-reset-filters" class="px-3.5 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover text-[var(--link)]">Reset search &amp; filters</button>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =====================================================================
+       EVENT BINDINGS
+       ===================================================================== */
+    function bindOverviewEvents(root) {
+      root.querySelector('#ov-open-all')?.addEventListener('click', () => navigate('all'));
+      root.querySelector('#ov-open-findings')?.addEventListener('click', () => navigate('findings'));
+      root.querySelector('#ov-banner-findings')?.addEventListener('click', () => navigate('findings'));
+      root.querySelector('#eng-name-input')?.addEventListener('input', e => {
+        state.engagementName = e.target.value;
+        saveState();
+      });
+      root.querySelector('#eng-tester-input')?.addEventListener('input', e => {
+        state.tester = e.target.value;
+        saveState();
+      });
+      root.querySelectorAll('[data-open-domain]').forEach(b => b.addEventListener('click', () => navigate(b.dataset.openDomain)));
+      root.querySelectorAll('[data-jump-prio]').forEach(b => {
+        b.addEventListener('click', () => {
+          setPriorityFilter(b.dataset.jumpPrio);
+          navigate('all');
+        });
+      });
+    }
+
+    function bindChecklistEvents(root) {
+      root.querySelector('#btn-clear-filters')?.addEventListener('click', clearAllFilters);
+      root.querySelector('#btn-empty-reset-filters')?.addEventListener('click', clearAllFilters);
+
+      root.querySelectorAll('[data-nav-domain]').forEach(b => b.addEventListener('click', () => navigate(b.dataset.navDomain)));
+      root.querySelectorAll('[data-jump-domain]').forEach(b => b.addEventListener('click', () => navigate(b.dataset.jumpDomain)));
+
+      root.querySelectorAll('[data-toggle-phase]').forEach(hdr => {
+        hdr.addEventListener('click', () => {
+          const key = hdr.dataset.togglePhase;
+          if (collapsedPhases.has(key)) collapsedPhases.delete(key);
+          else collapsedPhases.add(key);
+          render();
+        });
+      });
+
+      root.querySelectorAll('[data-domain-checkall]').forEach(b => {
+        b.addEventListener('click', () => {
+          const items = getDomainItems(b.dataset.domainCheckall);
+          const prev = Object.fromEntries(items.map(i => [i.id, state.statuses[i.id]]));
+          items.forEach(i => { if (state.statuses[i.id] !== 'na') state.statuses[i.id] = 'done'; });
+          saveState(); render();
+          showToast('Marked domain checks complete.', 'Undo', () => {
+            Object.entries(prev).forEach(([k, v]) => { if (v) state.statuses[k] = v; else delete state.statuses[k]; });
+            saveState(); render();
+          });
+        });
+      });
+
+      root.querySelectorAll('[data-domain-clearall]').forEach(b => {
+        b.addEventListener('click', () => {
+          const items = getDomainItems(b.dataset.domainClearall);
+          const prev = Object.fromEntries(items.map(i => [i.id, state.statuses[i.id]]));
+          items.forEach(i => { delete state.statuses[i.id]; });
+          saveState(); render();
+          showToast('Cleared domain check marks.', 'Undo', () => {
+            Object.entries(prev).forEach(([k, v]) => { if (v) state.statuses[k] = v; });
+            saveState(); render();
+          });
+        });
+      });
+
+      root.querySelectorAll('[data-phase-checkall]').forEach(b => {
+        b.addEventListener('click', () => {
+          const [dId, phase] = b.dataset.phaseCheckall.split('::');
+          const items = getDomainItems(dId).filter(i => i.phase === phase);
+          items.forEach(i => { if (state.statuses[i.id] !== 'na') state.statuses[i.id] = 'done'; });
+          saveState(); render();
+        });
+      });
+
+      root.querySelectorAll('[data-phase-clearall]').forEach(b => {
+        b.addEventListener('click', () => {
+          const [dId, phase] = b.dataset.phaseClearall.split('::');
+          const items = getDomainItems(dId).filter(i => i.phase === phase);
+          items.forEach(i => { delete state.statuses[i.id]; });
+          saveState(); render();
+        });
+      });
+
+      root.querySelectorAll('[data-toggle-done]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.toggleDone;
+          const prev = state.statuses[id];
+          if (prev === 'done') delete state.statuses[id];
+          else state.statuses[id] = 'done';
+          saveState(); render();
+        });
+      });
+
+      root.querySelectorAll('[data-na-item]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.naItem;
+          if (state.statuses[id] === 'na') delete state.statuses[id];
+          else state.statuses[id] = 'na';
+          saveState(); render();
+        });
+      });
+
+      root.querySelectorAll('[data-toggle-expand]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.toggleExpand;
+          if (expandedItems.has(id)) expandedItems.delete(id);
+          else expandedItems.add(id);
+          refreshRow(btn.closest('[data-item-row]'), id);
+        });
+      });
+
+      root.querySelectorAll('[data-flag-item]').forEach(btn => {
+        btn.addEventListener('click', () => openFlagModal(btn.dataset.flagItem));
+      });
+
+      root.querySelectorAll('[data-delete-custom]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.deleteCustom;
+          const removed = state.customItems.find(c => c.id === id);
+          state.customItems = state.customItems.filter(c => c.id !== id);
+          delete state.statuses[id]; delete state.flags[id]; delete state.notes[id];
+          saveState(); render();
+          if (removed) {
+            showToast('Custom check deleted.', 'Undo', () => {
+              state.customItems.push(removed); saveState(); render();
+            });
+          }
+        });
+      });
+
+      root.querySelectorAll('[data-copy-cmd]').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(btn.dataset.copyCmd);
+            showToast('Copied command to clipboard.');
+          } catch {
+            showToast('Could not copy automatically.');
+          }
+        });
+      });
+
+      root.querySelectorAll('[data-note-input]').forEach(ta => {
+        ta.addEventListener('input', () => {
+          const id = ta.dataset.noteInput;
+          if (ta.value.trim()) state.notes[id] = ta.value;
+          else delete state.notes[id];
+          saveState();
+        });
+      });
+    }
+
+    function bindFindingsEvents(root) {
+      root.querySelector('#btn-goto-web')?.addEventListener('click', () => navigate('web'));
+      root.querySelector('#btn-export-findings-md')?.addEventListener('click', () => {
+        const md = generateMarkdownReport(true);
+        downloadFile(md, `${slugify(state.engagementName)}-findings.md`, 'text/markdown');
+        showToast('Exported findings Markdown report.');
+      });
+      root.querySelectorAll('[data-edit-flag]').forEach(b => b.addEventListener('click', () => openFlagModal(b.dataset.editFlag)));
+      root.querySelectorAll('[data-remove-flag]').forEach(b => {
+        b.addEventListener('click', () => {
+          const id = b.dataset.removeFlag;
+          const prev = state.flags[id];
+          delete state.flags[id];
+          saveState(); render();
+          showToast('Finding removed.', 'Undo', () => { state.flags[id] = prev; saveState(); render(); });
+        });
+      });
+    }
+
+    /* =====================================================================
+       MODALS
+       ===================================================================== */
+    function openModal(html, onBind) {
+      const root = document.getElementById('modal-root');
+      const panel = document.getElementById('modal-panel');
+      panel.innerHTML = html;
+      root.classList.remove('hidden');
+      panel.querySelectorAll('[data-modal-close]').forEach(b => b.addEventListener('click', closeModal));
+      if (onBind) onBind(panel);
+    }
+
+    function closeModal() {
+      document.getElementById('modal-root').classList.add('hidden');
+      document.getElementById('modal-panel').innerHTML = '';
+    }
+
+    function openFlagModal(itemId) {
+      const item = getAllItems().find(i => i.id === itemId);
+      if (!item) return;
+      const existing = state.flags[itemId];
+      const defaultSev = existing?.severity || item.priority || 'medium';
+
+      openModal(`
+        <div class="px-5 py-4 border-b border-[var(--border)] flex items-center justify-between gap-2">
+          <h3 class="text-sm font-semibold">${existing ? 'Edit Flagged Finding' : 'Flag as Finding'}</h3>
+          <button data-modal-close class="p-1 rounded-md text-[var(--muted-foreground)] surface-hover" aria-label="Close">✕</button>
+        </div>
+        <form id="flag-form" class="p-5 space-y-4 overflow-y-auto">
+          <div class="text-xs text-[var(--muted-foreground)]">${esc(item.title)}</div>
+          <label class="block space-y-1">
+            <span class="text-xs font-medium">Severity</span>
+            <select name="severity" class="w-full px-3 py-2 rounded-lg text-xs sm:text-sm bg-[var(--background)] border border-[var(--border)]">
+              ${['critical', 'high', 'medium', 'low', 'info'].map(s =>
+                `<option value="${s}" ${defaultSev === s ? 'selected' : ''}>${s.charAt(0).toUpperCase() + s.slice(1)}</option>`).join('')}
+            </select>
+          </label>
+          <label class="block space-y-1">
+            <span class="text-xs font-medium">Finding Summary &amp; Impact</span>
+            <textarea name="summary" rows="3" placeholder="Briefly describe the affected host/endpoint, reproduction note, and risk..."
+              class="w-full px-3 py-2 rounded-lg text-xs sm:text-sm bg-[var(--background)] border border-[var(--border)] placeholder:text-[var(--placeholder)]">${esc(existing?.summary || '')}</textarea>
+          </label>
+          <div class="flex items-center justify-between gap-2 pt-2 border-t border-[var(--border)]">
+            ${existing ? `<button type="button" id="flag-clear-btn" class="px-3 py-1.5 rounded-lg text-xs font-medium text-[var(--error)] hover:underline">Remove Finding</button>` : `<div></div>`}
+            <div class="flex items-center gap-2">
+              <button type="button" data-modal-close class="px-3 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover">Cancel</button>
+              <button type="submit" class="px-3.5 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90">Save Finding</button>
+            </div>
+          </div>
+        </form>
+      `, panel => {
+        panel.querySelector('#flag-clear-btn')?.addEventListener('click', () => {
+          delete state.flags[itemId];
+          saveState(); closeModal(); render();
+          showToast('Finding removed.');
+        });
+        panel.querySelector('#flag-form').addEventListener('submit', e => {
+          e.preventDefault();
+          const fd = new FormData(e.target);
+          state.flags[itemId] = {
+            severity: fd.get('severity'),
+            summary: String(fd.get('summary') || '').trim()
+          };
+          saveState(); closeModal(); render();
+          showToast('Finding saved to report.');
+        });
+      });
+    }
+
+    function openAddCustomModal() {
+      const defaultDomain = DOMAINS.some(d => d.id === activeView) ? activeView : 'web';
+      openModal(`
+        <div class="px-5 py-4 border-b border-[var(--border)] flex items-center justify-between gap-2">
+          <h3 class="text-sm font-semibold">Add Custom Checklist Item</h3>
+          <button data-modal-close class="p-1 rounded-md text-[var(--muted-foreground)] surface-hover" aria-label="Close">✕</button>
+        </div>
+        <form id="custom-item-form" class="p-5 space-y-3.5 overflow-y-auto">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="block space-y-1">
+              <span class="text-xs font-medium">Domain</span>
+              <select name="domainId" class="w-full px-3 py-1.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)]">
+                ${DOMAINS.map(d => `<option value="${d.id}" ${d.id === defaultDomain ? 'selected' : ''}>${esc(d.short)}</option>`).join('')}
+              </select>
+            </label>
+            <label class="block space-y-1">
+              <span class="text-xs font-medium">Priority</span>
+              <select name="priority" class="w-full px-3 py-1.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)]">
+                <option value="critical">Critical</option>
+                <option value="high" selected>High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </label>
+          </div>
+          <label class="block space-y-1">
+            <span class="text-xs font-medium">Check Title *</span>
+            <input name="title" required placeholder="e.g., Verify webhook HMAC signature validation"
+              class="w-full px-3 py-1.5 rounded-lg text-xs sm:text-sm bg-[var(--background)] border border-[var(--border)]" />
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="block space-y-1">
+              <span class="text-xs font-medium">Phase / Group</span>
+              <input name="phase" placeholder="e.g., Custom Checks" value="Custom Checks"
+                class="w-full px-3 py-1.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)]" />
+            </label>
+            <label class="block space-y-1">
+              <span class="text-xs font-medium">Standard / Ref</span>
+              <input name="standard" placeholder="e.g., Internal Policy"
+                class="w-full px-3 py-1.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)]" />
+            </label>
+          </div>
+          <label class="block space-y-1">
+            <span class="text-xs font-medium">Objective / Description</span>
+            <textarea name="objective" rows="2" placeholder="What to verify and why it matters..."
+              class="w-full px-3 py-1.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)]"></textarea>
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="block space-y-1">
+              <span class="text-xs font-medium">Tools (comma-separated)</span>
+              <input name="tools" placeholder="e.g., curl, Burp Suite"
+                class="w-full px-3 py-1.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)]" />
+            </label>
+            <label class="block space-y-1">
+              <span class="text-xs font-medium">Reference Command</span>
+              <input name="cmd" placeholder="Optional command snippet"
+                class="w-full px-3 py-1.5 rounded-lg text-xs font-mono bg-[var(--background)] border border-[var(--border)]" />
+            </label>
+          </div>
+          <div class="flex items-center justify-end gap-2 pt-2 border-t border-[var(--border)]">
+            <button type="button" data-modal-close class="px-3 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover">Cancel</button>
+            <button type="submit" class="px-3.5 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90">Add Check</button>
+          </div>
+        </form>
+      `, panel => {
+        panel.querySelector('#custom-item-form').addEventListener('submit', e => {
+          e.preventDefault();
+          const fd = new FormData(e.target);
+          const item = {
+            id: `custom-${Date.now()}`,
+            domainId: fd.get('domainId'),
+            phase: String(fd.get('phase') || 'Custom Checks').trim() || 'Custom Checks',
+            title: String(fd.get('title') || '').trim(),
+            priority: fd.get('priority'),
+            standard: String(fd.get('standard') || '').trim(),
+            objective: String(fd.get('objective') || '').trim(),
+            tools: String(fd.get('tools') || '').trim(),
+            cmd: String(fd.get('cmd') || '').trim()
+          };
+          if (!item.title) return;
+          state.customItems.push(item);
+          saveState(); closeModal();
+          if (activeView !== 'all' && activeView !== item.domainId) activeView = item.domainId;
+          render();
+          showToast('Custom check added.');
+        });
+      });
+    }
+
+    function openExportModal() {
+      openModal(`
+        <div class="px-5 py-4 border-b border-[var(--border)] flex items-center justify-between gap-2">
+          <h3 class="text-sm font-semibold">Export Engagement Data</h3>
+          <button data-modal-close class="p-1 rounded-md text-[var(--muted-foreground)] surface-hover" aria-label="Close">✕</button>
+        </div>
+        <div class="p-5 space-y-3">
+          <p class="text-xs text-[var(--muted-foreground)]">Export your progress, notes, custom items, and flagged findings for reporting or backup.</p>
+          <button id="exp-md-full" class="w-full p-3.5 rounded-xl surface-subtle surface-hover text-left flex items-center justify-between gap-3">
+            <div>
+              <div class="text-xs font-semibold">Full Checklist Report (Markdown)</div>
+              <div class="text-xs text-[var(--muted-foreground)]">All 14 domains, statuses, findings &amp; field notes</div>
+            </div>
+            <span class="text-xs font-medium text-[var(--primary)]">.md</span>
+          </button>
+          <button id="exp-md-findings" class="w-full p-3.5 rounded-xl surface-subtle surface-hover text-left flex items-center justify-between gap-3">
+            <div>
+              <div class="text-xs font-semibold">Flagged Findings Summary (Markdown)</div>
+              <div class="text-xs text-[var(--muted-foreground)]">Only flagged issues sorted by severity</div>
+            </div>
+            <span class="text-xs font-medium text-[var(--primary)]">.md</span>
+          </button>
+          <button id="exp-json" class="w-full p-3.5 rounded-xl surface-subtle surface-hover text-left flex items-center justify-between gap-3">
+            <div>
+              <div class="text-xs font-semibold">Backup Snapshot (JSON)</div>
+              <div class="text-xs text-[var(--muted-foreground)]">Re-import later to restore exact engagement state</div>
+            </div>
+            <span class="text-xs font-medium text-[var(--primary)]">.json</span>
+          </button>
+          <button id="exp-print" class="w-full p-3.5 rounded-xl surface-subtle surface-hover text-left flex items-center justify-between gap-3">
+            <div>
+              <div class="text-xs font-semibold">Print Current View / Save PDF</div>
+              <div class="text-xs text-[var(--muted-foreground)]">Clean print-formatted layout</div>
+            </div>
+            <span class="text-xs font-medium text-[var(--muted-foreground)]">PDF</span>
+          </button>
+        </div>
+      `, panel => {
+        const slug = slugify(state.engagementName);
+        panel.querySelector('#exp-md-full').onclick = () => {
+          downloadFile(generateMarkdownReport(false), `${slug}-full-checklist.md`, 'text/markdown');
+          closeModal(); showToast('Downloaded full Markdown checklist.');
+        };
+        panel.querySelector('#exp-md-findings').onclick = () => {
+          downloadFile(generateMarkdownReport(true), `${slug}-findings.md`, 'text/markdown');
+          closeModal(); showToast('Downloaded findings Markdown report.');
+        };
+        panel.querySelector('#exp-json').onclick = () => {
+          downloadFile(JSON.stringify(state, null, 2), `${slug}-backup.json`, 'application/json');
+          closeModal(); showToast('Downloaded JSON backup.');
+        };
+        panel.querySelector('#exp-print').onclick = () => { closeModal(); setTimeout(() => window.print(), 120); };
+      });
+    }
+
+    function openResetModal() {
+      openModal(`
+        <div class="px-5 py-4 border-b border-[var(--border)] flex items-center justify-between gap-2">
+          <h3 class="text-sm font-semibold">Reset Checklist Progress</h3>
+          <button data-modal-close class="p-1 rounded-md text-[var(--muted-foreground)] surface-hover" aria-label="Close">✕</button>
+        </div>
+        <div class="p-5 space-y-4">
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+            This will clear all checkmarks, N/A markers, flagged findings, notes, and custom items saved in your browser. Export a JSON backup first if you want to keep a copy.
+          </p>
+          <div class="flex items-center justify-end gap-2">
+            <button data-modal-close class="px-3 py-1.5 rounded-lg text-xs font-medium surface-subtle surface-hover">Cancel</button>
+            <button id="confirm-reset-btn" class="px-3.5 py-1.5 rounded-lg text-xs font-medium" style="background-color: var(--error); color: var(--background);">Reset Everything</button>
+          </div>
+        </div>
+      `, panel => {
+        panel.querySelector('#confirm-reset-btn').onclick = () => {
+          state = DEFAULT_STATE();
+          saveState(); closeModal(); render();
+          showToast('Checklist progress cleared.');
+        };
+      });
+    }
+
+    /* =====================================================================
+       EXPORT / IMPORT HELPERS
+       ===================================================================== */
+    function slugify(s) {
+      return (String(s || 'engagement').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) || 'engagement';
+    }
+
+    function downloadFile(content, filename, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function generateMarkdownReport(findingsOnly) {
+      const all = getAllItems();
+      const st = computeStats(all);
+      const lines = [
+        `# ${state.engagementName || 'Ethical Hacking Assessment'} — ${findingsOnly ? 'Findings Summary' : 'Full Checklist'}`,
+        '',
+        `- **Date:** ${new Date().toISOString().slice(0, 10)}`,
+        state.tester ? `- **Tester:** ${state.tester}` : null,
+        `- **Completion:** ${st.done}/${st.applicable} (${st.pct}%)${st.na ? `, ${st.na} N/A` : ''}`,
+        `- **Flagged Findings:** ${st.flagged}`,
+        ''
+      ].filter(x => x !== null);
+
+      if (findingsOnly) {
+        const sevOrder = { critical: 0, high: 1, medium: 2, low: 3, info: 4 };
+        const flagged = all.filter(i => !!state.flags[i.id])
+          .sort((a, b) => (sevOrder[state.flags[a.id].severity] ?? 9) - (sevOrder[state.flags[b.id].severity] ?? 9));
+        if (!flagged.length) lines.push('_No findings flagged yet._');
+        flagged.forEach(it => {
+          const f = state.flags[it.id];
+          const d = getDomainById(it.domainId);
+          lines.push(`## [${f.severity.toUpperCase()}] ${it.title}`);
+          lines.push(`- **Domain:** ${d ? d.name : it.domainId} — ${it.phase}`);
+          if (it.standard) lines.push(`- **Reference:** ${it.standard}`);
+          if (f.summary) lines.push('', f.summary);
+          if (state.notes[it.id]) lines.push('', '```text', state.notes[it.id], '```');
+          lines.push('');
+        });
+      } else {
+        DOMAINS.forEach(d => {
+          const dItems = getDomainItems(d.id);
+          const ds = computeStats(dItems);
+          lines.push(`## ${d.name} (${ds.done}/${ds.applicable}, ${ds.pct}%)`, '');
+          let curPhase = '';
+          dItems.forEach(it => {
+            if (it.phase !== curPhase) { curPhase = it.phase; lines.push(`### ${curPhase}`); }
+            const s = state.statuses[it.id];
+            const box = s === 'done' ? '[x]' : s === 'na' ? '[-]' : '[ ]';
+            const f = state.flags[it.id] ? ` **FLAG: ${state.flags[it.id].severity.toUpperCase()}**` : '';
+            lines.push(`- ${box} ${it.title} \`(${it.priority}${it.standard ? ' · ' + it.standard : ''})\`${f}`);
+            if (state.flags[it.id]?.summary) lines.push(`  - *Finding:* ${state.flags[it.id].summary}`);
+            if (state.notes[it.id]) lines.push(`  - *Notes:* ${state.notes[it.id].replace(/\n/g, ' ')}`);
+          });
+          lines.push('');
+        });
+      }
+      return lines.join('\n');
+    }
+
+    /* =====================================================================
+       GLOBAL CONTROLS
+       ===================================================================== */
+    function setStatusFilter(v) {
+      filterStatus = v;
+      document.getElementById('filter-status').value = v;
+      document.getElementById('filter-status-m').value = v;
+      render();
+    }
+    function setPriorityFilter(v) {
+      filterPriority = v;
+      document.getElementById('filter-priority').value = v;
+      document.getElementById('filter-priority-m').value = v;
+      render();
+    }
+    function clearAllFilters() {
+      searchQuery = '';
+      document.getElementById('search-input').value = '';
+      setStatusFilter('all');
+      setPriorityFilter('all');
+    }
+
+    function openMobileSidebar() {
+      document.getElementById('sidebar').classList.remove('-translate-x-full');
+      document.getElementById('sidebar-backdrop').classList.remove('hidden');
+    }
+    function closeMobileSidebar() {
+      document.getElementById('sidebar').classList.add('-translate-x-full');
+      document.getElementById('sidebar-backdrop').classList.add('hidden');
+    }
+
+    // Wire shell controls
+    document.getElementById('brand-home-btn').addEventListener('click', () => navigate('overview'));
+    document.getElementById('sidebar-open-btn').addEventListener('click', openMobileSidebar);
+    document.getElementById('sidebar-close-btn').addEventListener('click', closeMobileSidebar);
+    document.getElementById('sidebar-backdrop').addEventListener('click', closeMobileSidebar);
+
+    document.querySelectorAll('[data-nav-view]').forEach(btn => {
+      btn.addEventListener('click', () => navigate(btn.dataset.navView));
+    });
+
+    document.getElementById('search-input').addEventListener('input', e => {
+      searchQuery = e.target.value;
+      clearTimeout(window.searchTimer); window.searchTimer = setTimeout(render, 90);
+    });
+
+    document.getElementById('filter-status').addEventListener('change', e => setStatusFilter(e.target.value));
+    document.getElementById('filter-status-m').addEventListener('change', e => setStatusFilter(e.target.value));
+    document.getElementById('filter-priority').addEventListener('change', e => setPriorityFilter(e.target.value));
+    document.getElementById('filter-priority-m').addEventListener('change', e => setPriorityFilter(e.target.value));
+
+    document.getElementById('mobile-filter-toggle').addEventListener('click', e => {
+      const row = document.getElementById('mobile-filters-row');
+      const hidden = row.classList.toggle('hidden');
+      e.currentTarget.setAttribute('aria-expanded', String(!hidden));
+    });
+
+    document.getElementById('btn-add-custom').addEventListener('click', openAddCustomModal);
+    document.getElementById('btn-export-open').addEventListener('click', openExportModal);
+    document.getElementById('btn-reset-open').addEventListener('click', openResetModal);
+
+    document.getElementById('btn-import-trigger').addEventListener('click', () => {
+      document.getElementById('import-file-input').click();
+    });
+    document.getElementById('import-file-input').addEventListener('change', e => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result));
+          if (!parsed || typeof parsed !== 'object') throw new Error('Invalid JSON');
+          state = { ...DEFAULT_STATE(), ...parsed };
+          saveState(); render();
+          showToast('Imported engagement backup.');
+        } catch {
+          showToast('Invalid JSON backup file.');
+        }
+        e.target.value = '';
+      };
+      reader.readAsText(file);
+    });
+
+    document.getElementById('modal-root').addEventListener('click', e => {
+      if (e.target.id === 'modal-root') closeModal();
+    });
+
+    document.addEventListener('keydown', e => {
+      const tag = document.activeElement?.tagName;
+      if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+        e.preventDefault();
+        document.getElementById('search-input').focus();
+      } else if (e.key === 'Escape') {
+        closeModal();
+        closeMobileSidebar();
+      }
+    });
+
+    // Tap a row to open or close it
+    document.getElementById('main-content').addEventListener('click', e => {
+      const row = e.target.closest('[data-item-row]');
+      if (!row || e.target.closest('button,a,input,textarea,label,pre,.details') || String(getSelection())) return;
+      row.querySelector('[data-toggle-expand]')?.click();
+    });
+    // Keyboard: J/K move, X done, N not applicable, E details, F flag
+    let curId = null;
+    document.addEventListener('keydown', e => {
+      if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName) || document.getElementById('modal-panel').children.length) return;
+      const rows = [...document.querySelectorAll('#main-content [data-item-row]')].filter(r => r.offsetParent);
+      let i = rows.findIndex(r => r.dataset.itemRow === curId);
+      if (e.code === 'KeyJ' || e.code === 'KeyK') {
+        i = Math.max(0, Math.min(rows.length - 1, i + (e.code === 'KeyJ' ? 1 : -1)));
+        curId = rows[i]?.dataset.itemRow;
+      } else {
+        const sel = { KeyX: '[data-toggle-done]', KeyN: '[data-na-item]', KeyE: '[data-toggle-expand]', KeyF: '[data-flag-item]' }[e.code];
+        if (!sel || i < 0) return;
+        rows[i].querySelector(sel)?.click();
+      }
+      e.preventDefault();
+      document.querySelector('.kb-cur')?.classList.remove('kb-cur');
+      const cur = [...document.querySelectorAll('#main-content [data-item-row]')].find(r => r.dataset.itemRow === curId);
+      cur?.classList.add('kb-cur');
+      cur?.scrollIntoView({ block: 'nearest' });
+    });
+
+    // Initial render
+    render();
+  </script>
+</body>
+</html>
